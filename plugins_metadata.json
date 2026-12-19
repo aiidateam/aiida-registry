@@ -483,7 +483,7 @@
       "commits_count": 0,
       "development_status": "beta",
       "errors": [
-        "<a href='https://github.com/aiidateam/aiida-registry#E001'>E001</a>: Failed to install plugin aiida-abinit<pre>Collecting aiida-abinit\n  Downloading aiida_abinit-0.5.0-py3-none-any.whl.metadata (3.2 kB)\nRequirement already satisfied: aiida_core~=2.0 in ./.local/lib/python3.10/site-packages (from aiida_core[atomic_tools]~=2.0->aiida-abinit) (2.9.4)\nCollecting aiida-pseudo~=1.0 (from aiida-abinit)\n  Downloading aiida_pseudo-1.11.0-py3-none-any.whl.metadata (10 kB)\nCollecting abipy>=0.8.0 (from aiida-abinit)\n  Downloading abipy-1.0.0-py2.py3-none-any.whl.metadata (23 kB)\nRequirement already satisfied: packaging in /opt/conda/lib/python3.10/site-packages (from aiida-abinit) (26.3)\nCollecting pymatgen<=v2023.9.10 (from aiida-abinit)\n  Downloading pymatgen-2023.9.10-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (12 kB)\nRequirement already satisfied: numpy in ./.local/lib/python3.10/site-packages (from aiida-abinit) (2.2.6)\nCollecting importlib_resources (from aiida-abinit)\n  Downloading importlib_resources-7.1.0-py3-none-any.whl.metadata (4.0 kB)\nRequirement already satisfied: alembic~=1.8 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (1.20.1)\nRequirement already satisfied: archive-path~=0.4.2 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (0.4.2)\nRequirement already satisfied: asyncssh~=2.22 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (2.24.1)\nRequirement already satisfied: circus~=0.19.0 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (0.19.0)\nRequirement already satisfied: click-spinner~=0.1.8 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (0.1.11)\nRequirement already satisfied: click<8.3,>=8.1.0 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (8.2.1)\nRequirement already satisfied: disk-objectstore~=1.5.0 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (1.5.0)\nRequirement already satisfied: docstring-parser in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (0.18.0)\nRequirement already satisfied: graphviz~=0.19 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (0.21)\nRequirement already satisfied: importlib-metadata~=6.0 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (6.11.0)\nRequirement already satisfied: plumpy~=0.26.0 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (0.26.1)\nRequirement already satisfied: ipython>=7.6 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (8.39.0)\nRequirement already satisfied: jedi<0.19 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (0.18.2)\nRequirement already satisfied: jinja2~=3.0 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (3.1.6)\nRequirement already satisfied: kiwipy~=0.9.0 in ./.local/lib/python3.10/site-packages (from kiwipy[rmq]~=0.9.0->aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (0.9.0)\nRequirement already satisfied: paramiko~=3.0 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (3.5.1)\nRequirement already satisfied: pgsu~=0.3.0 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (0.3.0)\nRequirement already satisfied: psutil~=7.0 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (7.2.2)\nRequirement already satisfied: psycopg<4,>=3.0.2 in ./.local/lib/python3.10/site-packages (from psycopg[binary]<4,>=3.0.2->aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (3.3.6)\nRequirement already satisfied: pydantic~=2.12 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (2.14.1)\nRequirement already satisfied: pytz~=2021.1 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (2021.3)\nRequirement already satisfied: pyyaml~=6.0 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (6.0.3)\nRequirement already satisfied: requests~=2.0 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (2.34.2)\nRequirement already satisfied: sqlalchemy<3,>=2.0.20 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (2.0.55)\nRequirement already satisfied: tabulate<0.10.0,>=0.9.0 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (0.9.0)\nRequirement already satisfied: tqdm~=4.45 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (4.70.1)\nRequirement already satisfied: typing-extensions~=4.13 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (4.16.0)\nRequirement already satisfied: upf_to_json~=0.9.2 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (0.9.5)\nRequirement already satisfied: wrapt~=1.11 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (1.17.3)\nCollecting PyCifRW~=4.4 (from aiida_core[atomic_tools]~=2.0->aiida-abinit)\n  Downloading PyCifRW-4.4.6.tar.gz (1.1 MB)\n     \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 1.1/1.1 MB 56.9 MB/s  0:00:00\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nCollecting ase~=3.21 (from aiida_core[atomic_tools]~=2.0->aiida-abinit)\n  Downloading ase-3.29.0-py3-none-any.whl.metadata (4.4 kB)\nCollecting matplotlib>=3.3.4,~=3.3 (from aiida_core[atomic_tools]~=2.0->aiida-abinit)\n  Downloading matplotlib-3.10.9-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (52 kB)\nINFO: pip is looking at multiple versions of aiida-core[atomic-tools] to determine which version is compatible with other requirements. This could take a while.\nCollecting aiida-abinit\n  Downloading aiida_abinit-0.4.0-py3-none-any.whl.metadata (3.2 kB)\nINFO: pip is looking at multiple versions of aiida-abinit to determine which version is compatible with other requirements. This could take a while.\n  Downloading aiida_abinit-0.3.0-py3-none-any.whl.metadata (3.1 kB)\nCollecting aiida_core~=2.0 (from aiida_core[atomic_tools]~=2.0->aiida-abinit)\n  Downloading aiida_core-2.9.4-py3-none-any.whl.metadata (12 kB)\n\nThe conflict is caused by:\n    aiida-abinit 0.4.0 depends on aiida_core<3.0.0 and ~=1.6.3\n    aiida-abinit 0.3.0 depends on aiida-core<=2.0.0 and ~=1.6.3\n    The user requested (constraint) aiida-core==2.9.4\n\nAdditionally, some packages in these conflicts have no matching distributions available for your environment:\n    aiida-core\n\nTo fix this you could try to:\n1. loosen the range of package versions you've specified\n2. remove package versions to allow pip to attempt to solve the dependency conflict\n\nERROR: Cannot install aiida-abinit==0.3.0 and aiida-abinit==0.4.0 because these package versions have conflicting dependencies.\nERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts\n</pre>"
+        "<a href='https://github.com/aiidateam/aiida-registry#E001'>E001</a>: Failed to install plugin aiida-abinit<pre>Collecting aiida-abinit\n  Downloading aiida_abinit-0.5.0-py3-none-any.whl.metadata (3.2 kB)\nRequirement already satisfied: aiida_core~=2.0 in ./.local/lib/python3.10/site-packages (from aiida_core[atomic_tools]~=2.0->aiida-abinit) (2.9.4)\nCollecting aiida-pseudo~=1.0 (from aiida-abinit)\n  Downloading aiida_pseudo-1.11.0-py3-none-any.whl.metadata (10 kB)\nCollecting abipy>=0.8.0 (from aiida-abinit)\n  Downloading abipy-1.0.0-py2.py3-none-any.whl.metadata (23 kB)\nRequirement already satisfied: packaging in /opt/conda/lib/python3.10/site-packages (from aiida-abinit) (26.3)\nCollecting pymatgen<=v2023.9.10 (from aiida-abinit)\n  Downloading pymatgen-2023.9.10-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (12 kB)\nRequirement already satisfied: numpy in ./.local/lib/python3.10/site-packages (from aiida-abinit) (2.2.6)\nCollecting importlib_resources (from aiida-abinit)\n  Downloading importlib_resources-7.1.0-py3-none-any.whl.metadata (4.0 kB)\nRequirement already satisfied: alembic~=1.8 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (1.20.1)\nRequirement already satisfied: archive-path~=0.4.2 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (0.4.2)\nRequirement already satisfied: asyncssh~=2.22 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (2.24.1)\nRequirement already satisfied: circus~=0.19.0 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (0.19.0)\nRequirement already satisfied: click-spinner~=0.1.8 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (0.1.11)\nRequirement already satisfied: click<8.3,>=8.1.0 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (8.2.1)\nRequirement already satisfied: disk-objectstore~=1.5.0 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (1.5.0)\nRequirement already satisfied: docstring-parser in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (0.18.0)\nRequirement already satisfied: graphviz~=0.19 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (0.21)\nRequirement already satisfied: importlib-metadata~=6.0 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (6.11.0)\nRequirement already satisfied: plumpy~=0.26.0 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (0.26.1)\nRequirement already satisfied: ipython>=7.6 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (8.39.0)\nRequirement already satisfied: jedi<0.19 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (0.18.2)\nRequirement already satisfied: jinja2~=3.0 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (3.1.6)\nRequirement already satisfied: kiwipy~=0.9.0 in ./.local/lib/python3.10/site-packages (from kiwipy[rmq]~=0.9.0->aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (0.9.0)\nRequirement already satisfied: paramiko~=3.0 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (3.5.1)\nRequirement already satisfied: pgsu~=0.3.0 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (0.3.0)\nRequirement already satisfied: psutil~=7.0 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (7.2.2)\nRequirement already satisfied: psycopg<4,>=3.0.2 in ./.local/lib/python3.10/site-packages (from psycopg[binary]<4,>=3.0.2->aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (3.3.6)\nRequirement already satisfied: pydantic~=2.12 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (2.14.1)\nRequirement already satisfied: pytz~=2021.1 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (2021.3)\nRequirement already satisfied: pyyaml~=6.0 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (6.0.3)\nRequirement already satisfied: requests~=2.0 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (2.34.2)\nRequirement already satisfied: sqlalchemy<3,>=2.0.20 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (2.0.55)\nRequirement already satisfied: tabulate<0.10.0,>=0.9.0 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (0.9.0)\nRequirement already satisfied: tqdm~=4.45 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (4.70.1)\nRequirement already satisfied: typing-extensions~=4.13 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (4.16.0)\nRequirement already satisfied: upf_to_json~=0.9.2 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (0.9.5)\nRequirement already satisfied: wrapt~=1.11 in ./.local/lib/python3.10/site-packages (from aiida_core~=2.0->aiida_core[atomic_tools]~=2.0->aiida-abinit) (1.17.3)\nCollecting PyCifRW~=4.4 (from aiida_core[atomic_tools]~=2.0->aiida-abinit)\n  Downloading PyCifRW-4.4.6.tar.gz (1.1 MB)\n     \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 1.1/1.1 MB 58.1 MB/s  0:00:00\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nCollecting ase~=3.21 (from aiida_core[atomic_tools]~=2.0->aiida-abinit)\n  Downloading ase-3.29.0-py3-none-any.whl.metadata (4.4 kB)\nCollecting matplotlib>=3.3.4,~=3.3 (from aiida_core[atomic_tools]~=2.0->aiida-abinit)\n  Downloading matplotlib-3.10.9-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (52 kB)\nINFO: pip is looking at multiple versions of aiida-core[atomic-tools] to determine which version is compatible with other requirements. This could take a while.\nCollecting aiida-abinit\n  Downloading aiida_abinit-0.4.0-py3-none-any.whl.metadata (3.2 kB)\nINFO: pip is looking at multiple versions of aiida-abinit to determine which version is compatible with other requirements. This could take a while.\n  Downloading aiida_abinit-0.3.0-py3-none-any.whl.metadata (3.1 kB)\nCollecting aiida_core~=2.0 (from aiida_core[atomic_tools]~=2.0->aiida-abinit)\n  Downloading aiida_core-2.9.4-py3-none-any.whl.metadata (12 kB)\nERROR: Cannot install aiida-abinit==0.3.0 and aiida-abinit==0.4.0 because these package versions have conflicting dependencies.\n\nThe conflict is caused by:\n    aiida-abinit 0.4.0 depends on aiida_core<3.0.0 and ~=1.6.3\n    aiida-abinit 0.3.0 depends on aiida-core<=2.0.0 and ~=1.6.3\n    The user requested (constraint) aiida-core==2.9.4\n\nAdditionally, some packages in these conflicts have no matching distributions available for your environment:\n    aiida-core\n\nTo fix this you could try to:\n1. loosen the range of package versions you've specified\n2. remove package versions to allow pip to attempt to solve the dependency conflict\n\nERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts\n</pre>"
       ],
       "warnings": [],
       "summaryinfo": [
@@ -863,7 +863,7 @@
       },
       "commits_count": 0,
       "errors": [
-        "<a href='https://github.com/aiidateam/aiida-registry#E001'>E001</a>: Failed to install plugin aiida-alloy<pre>Collecting git+https://github.com/DanielMarchand/aiida-alloy\n  Cloning https://github.com/DanielMarchand/aiida-alloy to /tmp/pip-req-build-fa6icwz8\n  Running command git clone --filter=blob:none --quiet https://github.com/DanielMarchand/aiida-alloy /tmp/pip-req-build-fa6icwz8\n  Resolved https://github.com/DanielMarchand/aiida-alloy to commit dfae54b29291dfe94d4a5ca136738020f447bc1e\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'error'\n  error: subprocess-exited-with-error\n  \n  \u00d7 Getting requirements to build wheel did not run successfully.\n  \u2502 exit code: 1\n  \u2570\u2500> [17 lines of output]\n      Traceback (most recent call last):\n        File \"/opt/conda/lib/python3.10/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py\", line 389, in <module>\n          main()\n        File \"/opt/conda/lib/python3.10/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py\", line 373, in main\n          json_out[\"return_val\"] = hook(**hook_input[\"kwargs\"])\n        File \"/opt/conda/lib/python3.10/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py\", line 143, in get_requires_for_build_wheel\n          return hook(config_settings)\n        File \"/tmp/pip-build-env-jrao2qkd/overlay/lib/python3.10/site-packages/setuptools/build_meta.py\", line 333, in get_requires_for_build_wheel\n          return self._get_build_requires(config_settings, requirements=[])\n        File \"/tmp/pip-build-env-jrao2qkd/overlay/lib/python3.10/site-packages/setuptools/build_meta.py\", line 301, in _get_build_requires\n          self.run_setup()\n        File \"/tmp/pip-build-env-jrao2qkd/overlay/lib/python3.10/site-packages/setuptools/build_meta.py\", line 520, in run_setup\n          super().run_setup(setup_script=setup_script)\n        File \"/tmp/pip-build-env-jrao2qkd/overlay/lib/python3.10/site-packages/setuptools/build_meta.py\", line 317, in run_setup\n          exec(code, locals())  # noqa: S102 # exec is intentional here\n        File \"<string>\", line 20, in <module>\n      FileNotFoundError: [Errno 2] No such file or directory: 'README.md'\n      [end of output]\n  \n  note: This error originates from a subprocess, and is likely not a problem with pip.\nERROR: Failed to build 'git+https://github.com/DanielMarchand/aiida-alloy' when getting requirements to build wheel\n</pre>"
+        "<a href='https://github.com/aiidateam/aiida-registry#E001'>E001</a>: Failed to install plugin aiida-alloy<pre>Collecting git+https://github.com/DanielMarchand/aiida-alloy\n  Cloning https://github.com/DanielMarchand/aiida-alloy to /tmp/pip-req-build-abu8d4v4\n  Running command git clone --filter=blob:none --quiet https://github.com/DanielMarchand/aiida-alloy /tmp/pip-req-build-abu8d4v4\n  Resolved https://github.com/DanielMarchand/aiida-alloy to commit dfae54b29291dfe94d4a5ca136738020f447bc1e\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'error'\n  error: subprocess-exited-with-error\n  \n  \u00d7 Getting requirements to build wheel did not run successfully.\n  \u2502 exit code: 1\n  \u2570\u2500> [17 lines of output]\n      Traceback (most recent call last):\n        File \"/opt/conda/lib/python3.10/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py\", line 389, in <module>\n          main()\n        File \"/opt/conda/lib/python3.10/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py\", line 373, in main\n          json_out[\"return_val\"] = hook(**hook_input[\"kwargs\"])\n        File \"/opt/conda/lib/python3.10/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py\", line 143, in get_requires_for_build_wheel\n          return hook(config_settings)\n        File \"/tmp/pip-build-env-v7gbqk5m/overlay/lib/python3.10/site-packages/setuptools/build_meta.py\", line 333, in get_requires_for_build_wheel\n          return self._get_build_requires(config_settings, requirements=[])\n        File \"/tmp/pip-build-env-v7gbqk5m/overlay/lib/python3.10/site-packages/setuptools/build_meta.py\", line 301, in _get_build_requires\n          self.run_setup()\n        File \"/tmp/pip-build-env-v7gbqk5m/overlay/lib/python3.10/site-packages/setuptools/build_meta.py\", line 520, in run_setup\n          super().run_setup(setup_script=setup_script)\n        File \"/tmp/pip-build-env-v7gbqk5m/overlay/lib/python3.10/site-packages/setuptools/build_meta.py\", line 317, in run_setup\n          exec(code, locals())  # noqa: S102 # exec is intentional here\n        File \"<string>\", line 20, in <module>\n      FileNotFoundError: [Errno 2] No such file or directory: 'README.md'\n      [end of output]\n  \n  note: This error originates from a subprocess, and is likely not a problem with pip.\nERROR: Failed to build 'git+https://github.com/DanielMarchand/aiida-alloy' when getting requirements to build wheel\n</pre>"
       ],
       "warnings": [
         "<a href='https://github.com/aiidateam/aiida-registry#W003'>W003</a>: Missing classifier 'Framework :: AiiDA'",
@@ -2508,473 +2508,8 @@
       "aiida_version": ">=2.0,<3.0",
       "entry_points": {
         "aiida.calculations": {
-          "castep.castep": {
-            "description": [
-              "Class representing a generic CASTEP calculation -",
-              "    This class should work for all types of calculations."
-            ],
-            "spec": {
-              "inputs": [
-                {
-                  "name": "parameters",
-                  "required": true,
-                  "valid_types": "Dict",
-                  "info": "A node that defines the input parameters"
-                },
-                {
-                  "name": "pseudos",
-                  "required": true,
-                  "valid_types": "",
-                  "info": "Use nodes for the pseudopotentails of one ofthe element in the structure. You should pass aa dictionary specifying the pseudpotential node foreach kind such as {O: <PsudoNode>}"
-                },
-                {
-                  "name": "structure",
-                  "required": true,
-                  "valid_types": "StructureData",
-                  "info": "The input structure"
-                },
-                {
-                  "name": "bs_kpoints",
-                  "required": false,
-                  "valid_types": "KpointsData, NoneType",
-                  "info": "Extra kpoints input for task: bandstructure"
-                },
-                {
-                  "name": "code",
-                  "required": false,
-                  "valid_types": "AbstractCode, NoneType",
-                  "info": "The `Code` to use for this job. This input is required, unless the `remote_folder` input is specified, which means an existing job is being imported and no code will actually be run."
-                },
-                {
-                  "name": "elnes_kpoints",
-                  "required": false,
-                  "valid_types": "KpointsData, NoneType",
-                  "info": "Extra kpoints input for task: elnes"
-                },
-                {
-                  "name": "kpoints",
-                  "required": false,
-                  "valid_types": "KpointsData, NoneType",
-                  "info": "Use a node defining the kpoints for the calculation"
-                },
-                {
-                  "name": "magres_kpoints",
-                  "required": false,
-                  "valid_types": "KpointsData, NoneType",
-                  "info": "Extra kpoints input for task: magres"
-                },
-                {
-                  "name": "metadata",
-                  "required": false,
-                  "valid_types": "",
-                  "info": ""
-                },
-                {
-                  "name": "monitors",
-                  "required": false,
-                  "valid_types": "Dict",
-                  "info": "Add monitoring functions that can inspect output files while the job is running and decide to prematurely terminate the job."
-                },
-                {
-                  "name": "optics_kpoints",
-                  "required": false,
-                  "valid_types": "KpointsData, NoneType",
-                  "info": "Extra kpoints input for task: optics"
-                },
-                {
-                  "name": "parent_calc_folder",
-                  "required": false,
-                  "valid_types": "RemoteData, NoneType",
-                  "info": "Use a remote folder as the parent folder. Useful for restarts."
-                },
-                {
-                  "name": "phonon_fine_kpoints",
-                  "required": false,
-                  "valid_types": "KpointsData, NoneType",
-                  "info": "Extra kpoints input for task: phonon, phonon+efield"
-                },
-                {
-                  "name": "phonon_kpoints",
-                  "required": false,
-                  "valid_types": "KpointsData, NoneType",
-                  "info": "Extra kpoints input for task: phonon, phonon+efield"
-                },
-                {
-                  "name": "remote_folder",
-                  "required": false,
-                  "valid_types": "RemoteData, NoneType",
-                  "info": "Remote directory containing the results of an already completed calculation job without AiiDA. The inputs should be passed to the `CalcJob` as normal but instead of launching the actual job, the engine will recreate the input files and then proceed straight to the retrieve step where the files of this `RemoteData` will be retrieved as if it had been actually launched through AiiDA. If a parser is defined in the inputs, the results are parsed and attached as output nodes as usual."
-                },
-                {
-                  "name": "settings",
-                  "required": false,
-                  "valid_types": "Dict, NoneType",
-                  "info": "A node for additional settings"
-                },
-                {
-                  "name": "spectral_kpoints",
-                  "required": false,
-                  "valid_types": "KpointsData, NoneType",
-                  "info": "Extra kpoints input for task: spectral"
-                },
-                {
-                  "name": "supercell_kpoints",
-                  "required": false,
-                  "valid_types": "KpointsData, NoneType",
-                  "info": "Extra kpoints input for task: phonon"
-                }
-              ],
-              "outputs": [
-                {
-                  "name": "output_parameters",
-                  "required": true,
-                  "valid_types": "Dict",
-                  "info": "Parsed results in a dictionary format."
-                },
-                {
-                  "name": "remote_folder",
-                  "required": true,
-                  "valid_types": "RemoteData",
-                  "info": "Input files necessary to run the process will be stored in this folder node."
-                },
-                {
-                  "name": "retrieved",
-                  "required": true,
-                  "valid_types": "FolderData",
-                  "info": "Files that are retrieved by the daemon will be stored in this node. By default the stdout and stderr of the scheduler will be added, but one can add more by specifying them in `CalcInfo.retrieve_list`."
-                },
-                {
-                  "name": "remote_stash",
-                  "required": false,
-                  "valid_types": "RemoteStashData",
-                  "info": "Contents of the `stash.source_list` option are stored in this remote folder after job completion."
-                }
-              ],
-              "exit_codes": [
-                {
-                  "status": 0,
-                  "message": "Calculation terminated gracefully, end found"
-                },
-                {
-                  "status": 1,
-                  "message": "The process has failed with an unspecified error."
-                },
-                {
-                  "status": 2,
-                  "message": "The process failed with legacy failure mode."
-                },
-                {
-                  "status": 10,
-                  "message": "The process returned an invalid output."
-                },
-                {
-                  "status": 11,
-                  "message": "The process did not register a required output."
-                },
-                {
-                  "status": 100,
-                  "message": "The process did not have the required `retrieved` output."
-                },
-                {
-                  "status": 101,
-                  "message": "SCF Cycles failed to reach convergence"
-                },
-                {
-                  "status": 103,
-                  "message": "Stopped execuation due to detection of 'stop ' keyword in param file."
-                },
-                {
-                  "status": 104,
-                  "message": "CASTEP generate error files. Check them for details"
-                },
-                {
-                  "status": 105,
-                  "message": "Cannot find the end of calculation"
-                },
-                {
-                  "status": 106,
-                  "message": "No output .castep files found"
-                },
-                {
-                  "status": 107,
-                  "message": "Calculation self-terminated due to time limit"
-                },
-                {
-                  "status": 108,
-                  "message": "No retrieve folder is found"
-                },
-                {
-                  "status": 110,
-                  "message": "The job ran out of memory."
-                },
-                {
-                  "status": 120,
-                  "message": "The job ran out of walltime."
-                },
-                {
-                  "status": 131,
-                  "message": "The specified account is invalid."
-                },
-                {
-                  "status": 140,
-                  "message": "The node running the job failed."
-                },
-                {
-                  "status": 150,
-                  "message": "{message}"
-                },
-                {
-                  "status": 160,
-                  "message": "{message}"
-                },
-                {
-                  "status": 200,
-                  "message": "UNKOWN ERROR"
-                },
-                {
-                  "status": 501,
-                  "message": "At least one kpoints/spin has no empty bands - please rerun with increased nextra_bands."
-                }
-              ]
-            },
-            "class": "aiida_castep.calculations.castep:CastepCalculation"
-          },
-          "castep.ts": {
-            "description": [
-              "CASTEP calculation for transition state search. Use an extra input product structure."
-            ],
-            "spec": {
-              "inputs": [
-                {
-                  "name": "parameters",
-                  "required": true,
-                  "valid_types": "Dict",
-                  "info": "A node that defines the input parameters"
-                },
-                {
-                  "name": "product_structure",
-                  "required": true,
-                  "valid_types": "StructureData",
-                  "info": "Product structure for transition state search."
-                },
-                {
-                  "name": "pseudos",
-                  "required": true,
-                  "valid_types": "",
-                  "info": "Use nodes for the pseudopotentails of one ofthe element in the structure. You should pass aa dictionary specifying the pseudpotential node foreach kind such as {O: <PsudoNode>}"
-                },
-                {
-                  "name": "structure",
-                  "required": true,
-                  "valid_types": "StructureData",
-                  "info": "The input structure"
-                },
-                {
-                  "name": "bs_kpoints",
-                  "required": false,
-                  "valid_types": "KpointsData, NoneType",
-                  "info": "Extra kpoints input for task: bandstructure"
-                },
-                {
-                  "name": "code",
-                  "required": false,
-                  "valid_types": "AbstractCode, NoneType",
-                  "info": "The `Code` to use for this job. This input is required, unless the `remote_folder` input is specified, which means an existing job is being imported and no code will actually be run."
-                },
-                {
-                  "name": "elnes_kpoints",
-                  "required": false,
-                  "valid_types": "KpointsData, NoneType",
-                  "info": "Extra kpoints input for task: elnes"
-                },
-                {
-                  "name": "kpoints",
-                  "required": false,
-                  "valid_types": "KpointsData, NoneType",
-                  "info": "Use a node defining the kpoints for the calculation"
-                },
-                {
-                  "name": "magres_kpoints",
-                  "required": false,
-                  "valid_types": "KpointsData, NoneType",
-                  "info": "Extra kpoints input for task: magres"
-                },
-                {
-                  "name": "metadata",
-                  "required": false,
-                  "valid_types": "",
-                  "info": ""
-                },
-                {
-                  "name": "monitors",
-                  "required": false,
-                  "valid_types": "Dict",
-                  "info": "Add monitoring functions that can inspect output files while the job is running and decide to prematurely terminate the job."
-                },
-                {
-                  "name": "optics_kpoints",
-                  "required": false,
-                  "valid_types": "KpointsData, NoneType",
-                  "info": "Extra kpoints input for task: optics"
-                },
-                {
-                  "name": "parent_calc_folder",
-                  "required": false,
-                  "valid_types": "RemoteData, NoneType",
-                  "info": "Use a remote folder as the parent folder. Useful for restarts."
-                },
-                {
-                  "name": "phonon_fine_kpoints",
-                  "required": false,
-                  "valid_types": "KpointsData, NoneType",
-                  "info": "Extra kpoints input for task: phonon, phonon+efield"
-                },
-                {
-                  "name": "phonon_kpoints",
-                  "required": false,
-                  "valid_types": "KpointsData, NoneType",
-                  "info": "Extra kpoints input for task: phonon, phonon+efield"
-                },
-                {
-                  "name": "remote_folder",
-                  "required": false,
-                  "valid_types": "RemoteData, NoneType",
-                  "info": "Remote directory containing the results of an already completed calculation job without AiiDA. The inputs should be passed to the `CalcJob` as normal but instead of launching the actual job, the engine will recreate the input files and then proceed straight to the retrieve step where the files of this `RemoteData` will be retrieved as if it had been actually launched through AiiDA. If a parser is defined in the inputs, the results are parsed and attached as output nodes as usual."
-                },
-                {
-                  "name": "settings",
-                  "required": false,
-                  "valid_types": "Dict, NoneType",
-                  "info": "A node for additional settings"
-                },
-                {
-                  "name": "spectral_kpoints",
-                  "required": false,
-                  "valid_types": "KpointsData, NoneType",
-                  "info": "Extra kpoints input for task: spectral"
-                },
-                {
-                  "name": "supercell_kpoints",
-                  "required": false,
-                  "valid_types": "KpointsData, NoneType",
-                  "info": "Extra kpoints input for task: phonon"
-                }
-              ],
-              "outputs": [
-                {
-                  "name": "output_parameters",
-                  "required": true,
-                  "valid_types": "Dict",
-                  "info": "Parsed results in a dictionary format."
-                },
-                {
-                  "name": "remote_folder",
-                  "required": true,
-                  "valid_types": "RemoteData",
-                  "info": "Input files necessary to run the process will be stored in this folder node."
-                },
-                {
-                  "name": "retrieved",
-                  "required": true,
-                  "valid_types": "FolderData",
-                  "info": "Files that are retrieved by the daemon will be stored in this node. By default the stdout and stderr of the scheduler will be added, but one can add more by specifying them in `CalcInfo.retrieve_list`."
-                },
-                {
-                  "name": "remote_stash",
-                  "required": false,
-                  "valid_types": "RemoteStashData",
-                  "info": "Contents of the `stash.source_list` option are stored in this remote folder after job completion."
-                }
-              ],
-              "exit_codes": [
-                {
-                  "status": 0,
-                  "message": "Calculation terminated gracefully, end found"
-                },
-                {
-                  "status": 1,
-                  "message": "The process has failed with an unspecified error."
-                },
-                {
-                  "status": 2,
-                  "message": "The process failed with legacy failure mode."
-                },
-                {
-                  "status": 10,
-                  "message": "The process returned an invalid output."
-                },
-                {
-                  "status": 11,
-                  "message": "The process did not register a required output."
-                },
-                {
-                  "status": 100,
-                  "message": "The process did not have the required `retrieved` output."
-                },
-                {
-                  "status": 101,
-                  "message": "SCF Cycles failed to reach convergence"
-                },
-                {
-                  "status": 103,
-                  "message": "Stopped execuation due to detection of 'stop ' keyword in param file."
-                },
-                {
-                  "status": 104,
-                  "message": "CASTEP generate error files. Check them for details"
-                },
-                {
-                  "status": 105,
-                  "message": "Cannot find the end of calculation"
-                },
-                {
-                  "status": 106,
-                  "message": "No output .castep files found"
-                },
-                {
-                  "status": 107,
-                  "message": "Calculation self-terminated due to time limit"
-                },
-                {
-                  "status": 108,
-                  "message": "No retrieve folder is found"
-                },
-                {
-                  "status": 110,
-                  "message": "The job ran out of memory."
-                },
-                {
-                  "status": 120,
-                  "message": "The job ran out of walltime."
-                },
-                {
-                  "status": 131,
-                  "message": "The specified account is invalid."
-                },
-                {
-                  "status": 140,
-                  "message": "The node running the job failed."
-                },
-                {
-                  "status": 150,
-                  "message": "{message}"
-                },
-                {
-                  "status": 160,
-                  "message": "{message}"
-                },
-                {
-                  "status": 200,
-                  "message": "UNKOWN ERROR"
-                },
-                {
-                  "status": 501,
-                  "message": "At least one kpoints/spin has no empty bands - please rerun with increased nextra_bands."
-                }
-              ]
-            },
-            "class": "aiida_castep.calculations.castep:CastepTSCalculation"
-          }
+          "castep.castep": "aiida_castep.calculations.castep:CastepCalculation",
+          "castep.ts": "aiida_castep.calculations.castep:CastepTSCalculation"
         },
         "aiida.cmdline.data": {
           "castep-helper": "aiida_castep.cmdline.helper_cmd:helper_cmd",
@@ -2997,585 +2532,19 @@
           "castep.castep": "aiida_castep.calculations.tools:CastepCalcTools"
         },
         "aiida.workflows": {
-          "castep.altrelax": {
-            "description": [
-              "A relaxation workflow that alternates between fixed cell and unfixed cell",
-              "    This is meidate the problem in CASTEP where if the cell is partially constraints",
-              "    the convergence would be very slow.",
-              "",
-              "    To overcome this problem, the structure should be relaxed with cell constraints",
-              "    then restart with fixed cell and repeat.",
-              "",
-              "    Following fields can be used in ``relax_options``",
-              "",
-              "    :var_cell_iter_max: Maximum iterations in variable cell relaxation, default to 10",
-              "",
-              "    :fix_cell_iter_max: Maximum iterations in fixed cell relaxation, default to 20"
-            ],
-            "spec": {
-              "inputs": [
-                {
-                  "name": "base",
-                  "required": true,
-                  "valid_types": "Data",
-                  "info": ""
-                },
-                {
-                  "name": "calc",
-                  "required": true,
-                  "valid_types": "Data",
-                  "info": ""
-                },
-                {
-                  "name": "structure",
-                  "required": true,
-                  "valid_types": "StructureData",
-                  "info": "Structure to be used for relaxation."
-                },
-                {
-                  "name": "clean_workdir",
-                  "required": false,
-                  "valid_types": "Bool, NoneType",
-                  "info": "Wether to clean the workdir of the calculations at the end of the workchain. The default is not performing any cleaning."
-                },
-                {
-                  "name": "metadata",
-                  "required": false,
-                  "valid_types": "",
-                  "info": ""
-                },
-                {
-                  "name": "relax_options",
-                  "required": false,
-                  "valid_types": "Dict, NoneType",
-                  "info": "Options for relaxation."
-                }
-              ],
-              "outputs": [
-                {
-                  "name": "output_bands",
-                  "required": true,
-                  "valid_types": "BandsData",
-                  "info": ""
-                },
-                {
-                  "name": "output_parameters",
-                  "required": true,
-                  "valid_types": "Dict",
-                  "info": ""
-                },
-                {
-                  "name": "remote_folder",
-                  "required": true,
-                  "valid_types": "RemoteData",
-                  "info": ""
-                },
-                {
-                  "name": "output_array",
-                  "required": false,
-                  "valid_types": "ArrayData",
-                  "info": ""
-                },
-                {
-                  "name": "output_structure",
-                  "required": false,
-                  "valid_types": "StructureData",
-                  "info": "The relaxed structure."
-                },
-                {
-                  "name": "output_trajectory",
-                  "required": false,
-                  "valid_types": "ArrayData",
-                  "info": ""
-                }
-              ],
-              "exit_codes": [
-                {
-                  "status": 1,
-                  "message": "The process has failed with an unspecified error."
-                },
-                {
-                  "status": 2,
-                  "message": "The process failed with legacy failure mode."
-                },
-                {
-                  "status": 10,
-                  "message": "The process returned an invalid output."
-                },
-                {
-                  "status": 11,
-                  "message": "The process did not register a required output."
-                },
-                {
-                  "status": 101,
-                  "message": "Subprocess lauched has failed in the relax stage"
-                },
-                {
-                  "status": 102,
-                  "message": "Geometry optimisation is not converged but the maximum iteration is exceeded."
-                },
-                {
-                  "status": 201,
-                  "message": "NO cell_constraints find in the input"
-                }
-              ]
-            },
-            "class": "aiida_castep.workflows.relax:CastepAlterRelaxWorkChain"
-          },
-          "castep.bands": {
-            "description": [
-              "Workchain for running bands calculation.",
-              "",
-              "    This workchain does the following:",
-              "",
-              "    1. Relax the structure if requested (eg. inputs passed to the relax namespace).",
-              "    2. Optionally: Do a SCF singlepoint calculation",
-              "    3. Do combined SCF + non-SCF calculation for bands and dos.",
-              "",
-              "    Inputs must be passed for the SCF calculation (dispatched to bands and DOS),",
-              "    others are optional.",
-              "",
-              "    Input for bands and dos calculations are optional. However, if they are needed, the full list of inputs must",
-              "    be passed. For the `parameters` node, one may choose to only specify those fields that need to be updated."
-            ],
-            "spec": {
-              "inputs": [
-                {
-                  "name": "scf",
-                  "required": true,
-                  "valid_types": "Data",
-                  "info": "Inputs for SCF workchain, mandatory. Used as template for bands/dos if not supplied separately"
-                },
-                {
-                  "name": "structure",
-                  "required": true,
-                  "valid_types": "StructureData",
-                  "info": "The input structure"
-                },
-                {
-                  "name": "bands",
-                  "required": false,
-                  "valid_types": "Data",
-                  "info": "Inputs for bands calculation, if needed"
-                },
-                {
-                  "name": "bands_kpoints",
-                  "required": false,
-                  "valid_types": "KpointsData, NoneType",
-                  "info": "Explicit kpoints for the bands"
-                },
-                {
-                  "name": "bands_kpoints_distance",
-                  "required": false,
-                  "valid_types": "Float, NoneType",
-                  "info": "Spacing for band distances, used by seekpath"
-                },
-                {
-                  "name": "clean_children_workdir",
-                  "required": false,
-                  "valid_types": "Str, NoneType",
-                  "info": "What part of the called children to clean"
-                },
-                {
-                  "name": "dos",
-                  "required": false,
-                  "valid_types": "Data",
-                  "info": "Inputs for DOS calculation, if needed"
-                },
-                {
-                  "name": "dos_kpoints",
-                  "required": false,
-                  "valid_types": "KpointsData, NoneType",
-                  "info": "Kpoints for running DOS calculations"
-                },
-                {
-                  "name": "metadata",
-                  "required": false,
-                  "valid_types": "",
-                  "info": ""
-                },
-                {
-                  "name": "only_dos",
-                  "required": false,
-                  "valid_types": "",
-                  "info": "Flag for running only DOS calculations"
-                },
-                {
-                  "name": "options",
-                  "required": false,
-                  "valid_types": "",
-                  "info": "Options for this workchain. Supported keywords: dos_smearing, dos_npoints."
-                },
-                {
-                  "name": "relax",
-                  "required": false,
-                  "valid_types": "Data",
-                  "info": "Inputs for Relaxation workchain, if needed"
-                },
-                {
-                  "name": "run_separate_scf",
-                  "required": false,
-                  "valid_types": "",
-                  "info": "Flag for running a separate SCF calculation, default to False"
-                }
-              ],
-              "outputs": [
-                {
-                  "name": "band_structure",
-                  "required": true,
-                  "valid_types": "",
-                  "info": "Computed band structure with labels"
-                },
-                {
-                  "name": "dos_bands",
-                  "required": false,
-                  "valid_types": "",
-                  "info": "Bands from the DOS calculation"
-                },
-                {
-                  "name": "primitive_structure",
-                  "required": false,
-                  "valid_types": "",
-                  "info": "Primitive structure used for band structure calculations"
-                },
-                {
-                  "name": "seekpath_parameters",
-                  "required": false,
-                  "valid_types": "",
-                  "info": "Parameters used by seekpath"
-                }
-              ],
-              "exit_codes": [
-                {
-                  "status": 1,
-                  "message": "The process has failed with an unspecified error."
-                },
-                {
-                  "status": 2,
-                  "message": "The process failed with legacy failure mode."
-                },
-                {
-                  "status": 10,
-                  "message": "The process returned an invalid output."
-                },
-                {
-                  "status": 11,
-                  "message": "The process did not register a required output."
-                },
-                {
-                  "status": 501,
-                  "message": "Relaxation workchain failed"
-                },
-                {
-                  "status": 502,
-                  "message": "SCF workchain failed"
-                },
-                {
-                  "status": 503,
-                  "message": "Band structure workchain failed"
-                },
-                {
-                  "status": 504,
-                  "message": "DOS workchain failed"
-                }
-              ]
-            },
-            "class": "aiida_castep.workflows.bands:CastepBandsWorkChain"
-          },
-          "castep.base": {
-            "description": [
-              "A basic workchain for generic CASTEP calculations.",
-              "    We try to handle erros such as walltime exceeded or SCF not converged"
-            ],
-            "spec": {
-              "inputs": [
-                {
-                  "name": "calc",
-                  "required": true,
-                  "valid_types": "Data",
-                  "info": ""
-                },
-                {
-                  "name": "calc_options",
-                  "required": false,
-                  "valid_types": "Dict, NoneType",
-                  "info": "Options to be passed to calculations's metadata.options"
-                },
-                {
-                  "name": "clean_workdir",
-                  "required": false,
-                  "valid_types": "Bool, NoneType",
-                  "info": "Wether to clean the workdir of the calculations or not, the default is not clean."
-                },
-                {
-                  "name": "continuation_folder",
-                  "required": false,
-                  "valid_types": "RemoteData, NoneType",
-                  "info": "Use a remote folder as the parent folder. Useful for restarts."
-                },
-                {
-                  "name": "ensure_gamma_centering",
-                  "required": false,
-                  "valid_types": "Bool, NoneType",
-                  "info": "Ensure the kpoint grid is gamma centred."
-                },
-                {
-                  "name": "kpoints_spacing",
-                  "required": false,
-                  "valid_types": "Float, NoneType",
-                  "info": "Kpoint spacing"
-                },
-                {
-                  "name": "max_iterations",
-                  "required": false,
-                  "valid_types": "Int",
-                  "info": "Maximum number of restarts"
-                },
-                {
-                  "name": "metadata",
-                  "required": false,
-                  "valid_types": "",
-                  "info": ""
-                },
-                {
-                  "name": "options",
-                  "required": false,
-                  "valid_types": "Dict, NoneType",
-                  "info": "Options specific to the workchain.Avaliable options: queue_wallclock_limit, use_castep_bin"
-                },
-                {
-                  "name": "pseudos_family",
-                  "required": false,
-                  "valid_types": "Str, NoneType",
-                  "info": "Pseudopotential family to be used"
-                },
-                {
-                  "name": "reuse_folder",
-                  "required": false,
-                  "valid_types": "RemoteData, NoneType",
-                  "info": "Use a remote folder as the parent folder. Useful for restarts."
-                }
-              ],
-              "outputs": [
-                {
-                  "name": "output_bands",
-                  "required": true,
-                  "valid_types": "BandsData",
-                  "info": ""
-                },
-                {
-                  "name": "output_parameters",
-                  "required": true,
-                  "valid_types": "Dict",
-                  "info": ""
-                },
-                {
-                  "name": "remote_folder",
-                  "required": true,
-                  "valid_types": "RemoteData",
-                  "info": ""
-                },
-                {
-                  "name": "output_array",
-                  "required": false,
-                  "valid_types": "ArrayData",
-                  "info": ""
-                },
-                {
-                  "name": "output_structure",
-                  "required": false,
-                  "valid_types": "StructureData",
-                  "info": ""
-                },
-                {
-                  "name": "output_trajectory",
-                  "required": false,
-                  "valid_types": "ArrayData",
-                  "info": ""
-                }
-              ],
-              "exit_codes": [
-                {
-                  "status": 1,
-                  "message": "The process has failed with an unspecified error."
-                },
-                {
-                  "status": 2,
-                  "message": "The process failed with legacy failure mode."
-                },
-                {
-                  "status": 10,
-                  "message": "The process returned an invalid output."
-                },
-                {
-                  "status": 11,
-                  "message": "The process did not register a required output."
-                },
-                {
-                  "status": 200,
-                  "message": "The maximum number of iterations has been exceeded"
-                },
-                {
-                  "status": 201,
-                  "message": "The maximum length of the wallclocks has been exceeded"
-                },
-                {
-                  "status": 301,
-                  "message": "CASTEP generated error files and is not recoverable"
-                },
-                {
-                  "status": 302,
-                  "message": "Cannot reach SCF convergence despite restart efforts"
-                },
-                {
-                  "status": 400,
-                  "message": "The stop flag has been put in the .param file to request termination of the calculation."
-                },
-                {
-                  "status": 900,
-                  "message": "Input validate is failed"
-                },
-                {
-                  "status": 901,
-                  "message": "Completed one iteration but found not calculation returned"
-                },
-                {
-                  "status": 1000,
-                  "message": "Error is not known"
-                }
-              ]
-            },
-            "class": "aiida_castep.workflows.base:CastepBaseWorkChain"
-          },
-          "castep.relax": {
-            "description": [
-              "WorkChain to relax structures.",
-              "    Restart the relaxation calculation until the structure is fully relaxed.",
-              "    Each CASTEP relaxation may finish without error with not fully relaxed structure",
-              "    if the number of iteration is exceeded (*geom_max_iter*).",
-              "    This workchain try to restart such calculations (wrapped in CastepBaseWorkChain)",
-              "    until the structure is fully relaxed",
-              "",
-              "    ``relax_options`` is a Dict of the options avaliable fields are:",
-              "",
-              "    - restart_mode: mode of restart, choose from ``reuse`` (default), ``structure``,",
-              "      ``continuation``.",
-              "    - bypass: Bypass relaxation control - e.g. no checking of the convergence.",
-              "      Can be used for doing singlepoint calculation."
-            ],
-            "spec": {
-              "inputs": [
-                {
-                  "name": "base",
-                  "required": true,
-                  "valid_types": "Data",
-                  "info": ""
-                },
-                {
-                  "name": "calc",
-                  "required": true,
-                  "valid_types": "Data",
-                  "info": ""
-                },
-                {
-                  "name": "structure",
-                  "required": true,
-                  "valid_types": "StructureData",
-                  "info": "Structure to be used for relaxation."
-                },
-                {
-                  "name": "clean_workdir",
-                  "required": false,
-                  "valid_types": "Bool, NoneType",
-                  "info": "Wether to clean the workdir of the calculations at the end of the workchain. The default is not performing any cleaning."
-                },
-                {
-                  "name": "metadata",
-                  "required": false,
-                  "valid_types": "",
-                  "info": ""
-                },
-                {
-                  "name": "relax_options",
-                  "required": false,
-                  "valid_types": "Dict, NoneType",
-                  "info": "Options for relaxation."
-                }
-              ],
-              "outputs": [
-                {
-                  "name": "output_bands",
-                  "required": true,
-                  "valid_types": "BandsData",
-                  "info": ""
-                },
-                {
-                  "name": "output_parameters",
-                  "required": true,
-                  "valid_types": "Dict",
-                  "info": ""
-                },
-                {
-                  "name": "remote_folder",
-                  "required": true,
-                  "valid_types": "RemoteData",
-                  "info": ""
-                },
-                {
-                  "name": "output_array",
-                  "required": false,
-                  "valid_types": "ArrayData",
-                  "info": ""
-                },
-                {
-                  "name": "output_structure",
-                  "required": false,
-                  "valid_types": "StructureData",
-                  "info": "The relaxed structure."
-                },
-                {
-                  "name": "output_trajectory",
-                  "required": false,
-                  "valid_types": "ArrayData",
-                  "info": ""
-                }
-              ],
-              "exit_codes": [
-                {
-                  "status": 1,
-                  "message": "The process has failed with an unspecified error."
-                },
-                {
-                  "status": 2,
-                  "message": "The process failed with legacy failure mode."
-                },
-                {
-                  "status": 10,
-                  "message": "The process returned an invalid output."
-                },
-                {
-                  "status": 11,
-                  "message": "The process did not register a required output."
-                },
-                {
-                  "status": 101,
-                  "message": "Subprocess lauched has failed in the relax stage"
-                },
-                {
-                  "status": 102,
-                  "message": "Geometry optimisation is not converged but the maximum iteration is exceeded."
-                }
-              ]
-            },
-            "class": "aiida_castep.workflows.relax:CastepRelaxWorkChain"
-          }
+          "castep.altrelax": "aiida_castep.workflows.relax:CastepAlterRelaxWorkChain",
+          "castep.bands": "aiida_castep.workflows.bands:CastepBandsWorkChain",
+          "castep.base": "aiida_castep.workflows.base:CastepBaseWorkChain",
+          "castep.relax": "aiida_castep.workflows.relax:CastepRelaxWorkChain"
         },
         "console_scripts": {
           "castep.mock": "aiida_castep.cmdline.mock_castep:mock_castep"
         }
       },
       "commits_count": 0,
-      "errors": [],
+      "errors": [
+        "<a href='https://github.com/aiidateam/aiida-registry#E001'>E001</a>: Failed to install plugin aiida-castep<pre>Collecting aiida-castep\n  Downloading aiida_castep-2.0.1-py3-none-any.whl.metadata (6.1 kB)\nRequirement already satisfied: aiida-core~=2.0 in ./.local/lib/python3.10/site-packages (from aiida-castep) (2.9.4)\nCollecting deepdiff (from aiida-castep)\n  Downloading deepdiff-9.1.0-py3-none-any.whl.metadata (8.4 kB)\nCollecting ase<4.0,>=3.0 (from aiida-castep)\n  Downloading ase-3.29.0-py3-none-any.whl.metadata (4.4 kB)\nCollecting matplotlib (from aiida-castep)\n  Downloading matplotlib-3.10.9-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (52 kB)\nCollecting six<2.0,>=1.0 (from aiida-castep)\n  Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)\nRequirement already satisfied: click in ./.local/lib/python3.10/site-packages (from aiida-castep) (8.2.1)\nCollecting castepinput==0.1.6 (from aiida-castep)\n  Downloading castepinput-0.1.6-py3-none-any.whl.metadata (3.0 kB)\nCollecting seekpath~=1.9.3 (from aiida-castep)\n  Downloading seekpath-1.9.7-py2.py3-none-any.whl.metadata (5.5 kB)\nCollecting castepxbin~=0.2.0 (from aiida-castep)\n  Downloading castepxbin-0.2.0-py3-none-any.whl.metadata (5.5 kB)\nRequirement already satisfied: numpy in ./.local/lib/python3.10/site-packages (from castepinput==0.1.6->aiida-castep) (2.2.6)\nRequirement already satisfied: alembic~=1.8 in ./.local/lib/python3.10/site-packages (from aiida-core~=2.0->aiida-castep) (1.20.1)\nRequirement already satisfied: archive-path~=0.4.2 in ./.local/lib/python3.10/site-packages (from aiida-core~=2.0->aiida-castep) (0.4.2)\nRequirement already satisfied: asyncssh~=2.22 in ./.local/lib/python3.10/site-packages (from aiida-core~=2.0->aiida-castep) (2.24.1)\nRequirement already satisfied: circus~=0.19.0 in ./.local/lib/python3.10/site-packages (from aiida-core~=2.0->aiida-castep) (0.19.0)\nRequirement already satisfied: click-spinner~=0.1.8 in ./.local/lib/python3.10/site-packages (from aiida-core~=2.0->aiida-castep) (0.1.11)\nRequirement already satisfied: disk-objectstore~=1.5.0 in ./.local/lib/python3.10/site-packages (from aiida-core~=2.0->aiida-castep) (1.5.0)\nRequirement already satisfied: docstring-parser in ./.local/lib/python3.10/site-packages (from aiida-core~=2.0->aiida-castep) (0.18.0)\nRequirement already satisfied: graphviz~=0.19 in ./.local/lib/python3.10/site-packages (from aiida-core~=2.0->aiida-castep) (0.21)\nRequirement already satisfied: importlib-metadata~=6.0 in ./.local/lib/python3.10/site-packages (from aiida-core~=2.0->aiida-castep) (6.11.0)\nRequirement already satisfied: plumpy~=0.26.0 in ./.local/lib/python3.10/site-packages (from aiida-core~=2.0->aiida-castep) (0.26.1)\nRequirement already satisfied: ipython>=7.6 in ./.local/lib/python3.10/site-packages (from aiida-core~=2.0->aiida-castep) (8.39.0)\nRequirement already satisfied: jedi<0.19 in ./.local/lib/python3.10/site-packages (from aiida-core~=2.0->aiida-castep) (0.18.2)\nRequirement already satisfied: jinja2~=3.0 in ./.local/lib/python3.10/site-packages (from aiida-core~=2.0->aiida-castep) (3.1.6)\nRequirement already satisfied: kiwipy~=0.9.0 in ./.local/lib/python3.10/site-packages (from kiwipy[rmq]~=0.9.0->aiida-core~=2.0->aiida-castep) (0.9.0)\nRequirement already satisfied: paramiko~=3.0 in ./.local/lib/python3.10/site-packages (from aiida-core~=2.0->aiida-castep) (3.5.1)\nRequirement already satisfied: pgsu~=0.3.0 in ./.local/lib/python3.10/site-packages (from aiida-core~=2.0->aiida-castep) (0.3.0)\nRequirement already satisfied: psutil~=7.0 in ./.local/lib/python3.10/site-packages (from aiida-core~=2.0->aiida-castep) (7.2.2)\nRequirement already satisfied: psycopg<4,>=3.0.2 in ./.local/lib/python3.10/site-packages (from psycopg[binary]<4,>=3.0.2->aiida-core~=2.0->aiida-castep) (3.3.6)\nRequirement already satisfied: pydantic~=2.12 in ./.local/lib/python3.10/site-packages (from aiida-core~=2.0->aiida-castep) (2.14.1)\nRequirement already satisfied: pytz~=2021.1 in ./.local/lib/python3.10/site-packages (from aiida-core~=2.0->aiida-castep) (2021.3)\nRequirement already satisfied: pyyaml~=6.0 in ./.local/lib/python3.10/site-packages (from aiida-core~=2.0->aiida-castep) (6.0.3)\nRequirement already satisfied: requests~=2.0 in ./.local/lib/python3.10/site-packages (from aiida-core~=2.0->aiida-castep) (2.34.2)\nRequirement already satisfied: sqlalchemy<3,>=2.0.20 in ./.local/lib/python3.10/site-packages (from aiida-core~=2.0->aiida-castep) (2.0.55)\nRequirement already satisfied: tabulate<0.10.0,>=0.9.0 in ./.local/lib/python3.10/site-packages (from aiida-core~=2.0->aiida-castep) (0.9.0)\nRequirement already satisfied: tqdm~=4.45 in ./.local/lib/python3.10/site-packages (from aiida-core~=2.0->aiida-castep) (4.70.1)\nRequirement already satisfied: typing-extensions~=4.13 in ./.local/lib/python3.10/site-packages (from aiida-core~=2.0->aiida-castep) (4.16.0)\nRequirement already satisfied: upf_to_json~=0.9.2 in ./.local/lib/python3.10/site-packages (from aiida-core~=2.0->aiida-castep) (0.9.5)\nRequirement already satisfied: wrapt~=1.11 in ./.local/lib/python3.10/site-packages (from aiida-core~=2.0->aiida-castep) (1.17.3)\nRequirement already satisfied: Mako in ./.local/lib/python3.10/site-packages (from alembic~=1.8->aiida-core~=2.0->aiida-castep) (1.4.3)\nRequirement already satisfied: tomli in ./.local/lib/python3.10/site-packages (from alembic~=1.8->aiida-core~=2.0->aiida-castep) (2.5.0)\nCollecting scipy>=1.8.1 (from ase<4.0,>=3.0->aiida-castep)\n  Downloading scipy-1.15.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (61 kB)\nRequirement already satisfied: cryptography>=48.0.1 in ./.local/lib/python3.10/site-packages (from asyncssh~=2.22->aiida-core~=2.0->aiida-castep) (50.0.2)\nCollecting numpy (from castepinput==0.1.6->aiida-castep)\n  Downloading numpy-1.26.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (61 kB)\nRequirement already satisfied: pyzmq>=17.0 in ./.local/lib/python3.10/site-packages (from circus~=0.19.0->aiida-core~=2.0->aiida-castep) (27.2.0)\nRequirement already satisfied: tornado>=5.0.2 in ./.local/lib/python3.10/site-packages (from circus~=0.19.0->aiida-core~=2.0->aiida-castep) (6.5.10)\nRequirement already satisfied: zipp>=0.5 in ./.local/lib/python3.10/site-packages (from importlib-metadata~=6.0->aiida-core~=2.0->aiida-castep) (4.1.2)\nRequirement already satisfied: parso<0.9.0,>=0.8.0 in ./.local/lib/python3.10/site-packages (from jedi<0.19->aiida-core~=2.0->aiida-castep) (0.8.7)\nRequirement already satisfied: MarkupSafe>=2.0 in ./.local/lib/python3.10/site-packages (from jinja2~=3.0->aiida-core~=2.0->aiida-castep) (3.0.4)\nRequirement already satisfied: deprecation in ./.local/lib/python3.10/site-packages (from kiwipy~=0.9.0->kiwipy[rmq]~=0.9.0->aiida-core~=2.0->aiida-castep) (2.1.0)\nRequirement already satisfied: shortuuid in ./.local/lib/python3.10/site-packages (from kiwipy~=0.9.0->kiwipy[rmq]~=0.9.0->aiida-core~=2.0->aiida-castep) (1.0.13)\nRequirement already satisfied: aio-pika~=9.5.0 in ./.local/lib/python3.10/site-packages (from kiwipy[rmq]~=0.9.0->aiida-core~=2.0->aiida-castep) (9.5.8)\nRequirement already satisfied: pamqp~=3.2 in ./.local/lib/python3.10/site-packages (from kiwipy[rmq]~=0.9.0->aiida-core~=2.0->aiida-castep) (3.3.0)\nRequirement already satisfied: pytray<0.4.0,>=0.3.4 in ./.local/lib/python3.10/site-packages (from kiwipy[rmq]~=0.9.0->aiida-core~=2.0->aiida-castep) (0.3.4)\nRequirement already satisfied: aiormq<7.0,>=6.8 in ./.local/lib/python3.10/site-packages (from aio-pika~=9.5.0->kiwipy[rmq]~=0.9.0->aiida-core~=2.0->aiida-castep) (6.9.4)\nRequirement already satisfied: exceptiongroup<2,>=1 in ./.local/lib/python3.10/site-packages (from aio-pika~=9.5.0->kiwipy[rmq]~=0.9.0->aiida-core~=2.0->aiida-castep) (1.3.1)\nRequirement already satisfied: yarl in ./.local/lib/python3.10/site-packages (from aio-pika~=9.5.0->kiwipy[rmq]~=0.9.0->aiida-core~=2.0->aiida-castep) (1.25.1)\nRequirement already satisfied: bcrypt>=3.2 in ./.local/lib/python3.10/site-packages (from paramiko~=3.0->aiida-core~=2.0->aiida-castep) (5.0.0)\nRequirement already satisfied: pynacl>=1.5 in ./.local/lib/python3.10/site-packages (from paramiko~=3.0->aiida-core~=2.0->aiida-castep) (1.6.2)\nRequirement already satisfied: greenback~=1.0 in ./.local/lib/python3.10/site-packages (from plumpy~=0.26.0->aiida-core~=2.0->aiida-castep) (1.3.0)\nRequirement already satisfied: greenlet>=3.2.4 in ./.local/lib/python3.10/site-packages (from plumpy~=0.26.0->aiida-core~=2.0->aiida-castep) (3.5.6)\nRequirement already satisfied: sniffio in ./.local/lib/python3.10/site-packages (from greenback~=1.0->plumpy~=0.26.0->aiida-core~=2.0->aiida-castep) (1.3.1)\nRequirement already satisfied: outcome in ./.local/lib/python3.10/site-packages (from greenback~=1.0->plumpy~=0.26.0->aiida-core~=2.0->aiida-castep) (1.3.0.post0)\nRequirement already satisfied: psycopg-binary==3.3.6 in ./.local/lib/python3.10/site-packages (from psycopg[binary]<4,>=3.0.2->aiida-core~=2.0->aiida-castep) (3.3.6)\nRequirement already satisfied: annotated-types>=0.6.0 in ./.local/lib/python3.10/site-packages (from pydantic~=2.12->aiida-core~=2.0->aiida-castep) (0.8.0)\nRequirement already satisfied: pydantic-core==2.50.1 in ./.local/lib/python3.10/site-packages (from pydantic~=2.12->aiida-core~=2.0->aiida-castep) (2.50.1)\nRequirement already satisfied: typing-inspection>=0.4.4 in ./.local/lib/python3.10/site-packages (from pydantic~=2.12->aiida-core~=2.0->aiida-castep) (0.4.4)\nRequirement already satisfied: charset_normalizer<4,>=2 in ./.local/lib/python3.10/site-packages (from requests~=2.0->aiida-core~=2.0->aiida-castep) (3.5.2)\nRequirement already satisfied: idna<4,>=2.5 in ./.local/lib/python3.10/site-packages (from requests~=2.0->aiida-core~=2.0->aiida-castep) (3.20)\nRequirement already satisfied: urllib3<3,>=1.26 in ./.local/lib/python3.10/site-packages (from requests~=2.0->aiida-core~=2.0->aiida-castep) (2.8.0)\nRequirement already satisfied: certifi>=2023.5.7 in ./.local/lib/python3.10/site-packages (from requests~=2.0->aiida-core~=2.0->aiida-castep) (2026.10.19)\nCollecting spglib>=1.14.1 (from seekpath~=1.9.3->aiida-castep)\n  Downloading spglib-2.7.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (4.2 kB)\nCollecting future>=0.15 (from seekpath~=1.9.3->aiida-castep)\n  Downloading future-1.0.0-py3-none-any.whl.metadata (4.0 kB)\nRequirement already satisfied: cffi>=2.0.0 in ./.local/lib/python3.10/site-packages (from cryptography>=48.0.1->asyncssh~=2.22->aiida-core~=2.0->aiida-castep) (2.1.1)\nRequirement already satisfied: pycparser in ./.local/lib/python3.10/site-packages (from cffi>=2.0.0->cryptography>=48.0.1->asyncssh~=2.22->aiida-core~=2.0->aiida-castep) (3.11)\nRequirement already satisfied: decorator in ./.local/lib/python3.10/site-packages (from ipython>=7.6->aiida-core~=2.0->aiida-castep) (5.3.1)\nRequirement already satisfied: matplotlib-inline in ./.local/lib/python3.10/site-packages (from ipython>=7.6->aiida-core~=2.0->aiida-castep) (0.2.2)\nRequirement already satisfied: pexpect>4.3 in ./.local/lib/python3.10/site-packages (from ipython>=7.6->aiida-core~=2.0->aiida-castep) (4.9.0)\nRequirement already satisfied: prompt_toolkit<3.1.0,>=3.0.41 in ./.local/lib/python3.10/site-packages (from ipython>=7.6->aiida-core~=2.0->aiida-castep) (3.0.53)\nRequirement already satisfied: pygments>=2.4.0 in ./.local/lib/python3.10/site-packages (from ipython>=7.6->aiida-core~=2.0->aiida-castep) (2.21.0)\nRequirement already satisfied: stack_data in ./.local/lib/python3.10/site-packages (from ipython>=7.6->aiida-core~=2.0->aiida-castep) (0.6.3)\nRequirement already satisfied: traitlets>=5.13.0 in ./.local/lib/python3.10/site-packages (from ipython>=7.6->aiida-core~=2.0->aiida-castep) (5.16.1)\nRequirement already satisfied: wcwidth>=0.1.4 in ./.local/lib/python3.10/site-packages (from prompt_toolkit<3.1.0,>=3.0.41->ipython>=7.6->aiida-core~=2.0->aiida-castep) (0.9.3)\nCollecting contourpy>=1.0.1 (from matplotlib->aiida-castep)\n  Downloading contourpy-1.3.2-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (5.5 kB)\nCollecting cycler>=0.10 (from matplotlib->aiida-castep)\n  Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)\nCollecting fonttools>=4.22.0 (from matplotlib->aiida-castep)\n  Downloading fonttools-4.65.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (125 kB)\nCollecting kiwisolver>=1.3.1 (from matplotlib->aiida-castep)\n  Downloading kiwisolver-1.5.1-cp310-cp310-manylinux_2_12_x86_64.manylinux2010_x86_64.whl.metadata (5.2 kB)\nRequirement already satisfied: packaging>=20.0 in /opt/conda/lib/python3.10/site-packages (from matplotlib->aiida-castep) (26.3)\nCollecting pillow>=8 (from matplotlib->aiida-castep)\n  Downloading pillow-12.3.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)\nCollecting pyparsing>=3 (from matplotlib->aiida-castep)\n  Downloading pyparsing-3.3.4-py3-none-any.whl.metadata (5.8 kB)\nCollecting python-dateutil>=2.7 (from matplotlib->aiida-castep)\n  Downloading python_dateutil-3.0.0-py2.py3-none-any.whl.metadata (8.2 kB)\nRequirement already satisfied: ptyprocess>=0.5 in ./.local/lib/python3.10/site-packages (from pexpect>4.3->ipython>=7.6->aiida-core~=2.0->aiida-castep) (0.7.0)\nCollecting tzdata (from python-dateutil>=2.7->matplotlib->aiida-castep)\n  Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)\nCollecting cachebox<6,>=5.2 (from deepdiff->aiida-castep)\n  Downloading cachebox-5.2.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (27 kB)\nCollecting orderly-set<6,>=5.5.0 (from deepdiff->aiida-castep)\n  Downloading orderly_set-5.5.0-py3-none-any.whl.metadata (6.6 kB)\nRequirement already satisfied: attrs>=19.2.0 in ./.local/lib/python3.10/site-packages (from outcome->greenback~=1.0->plumpy~=0.26.0->aiida-core~=2.0->aiida-castep) (26.1.0)\nRequirement already satisfied: executing>=1.2.0 in ./.local/lib/python3.10/site-packages (from stack_data->ipython>=7.6->aiida-core~=2.0->aiida-castep) (2.3.0)\nRequirement already satisfied: asttokens>=2.1.0 in ./.local/lib/python3.10/site-packages (from stack_data->ipython>=7.6->aiida-core~=2.0->aiida-castep) (3.0.2)\nRequirement already satisfied: pure-eval in ./.local/lib/python3.10/site-packages (from stack_data->ipython>=7.6->aiida-core~=2.0->aiida-castep) (0.2.4)\nRequirement already satisfied: multidict>=4.0 in ./.local/lib/python3.10/site-packages (from yarl->aio-pika~=9.5.0->kiwipy[rmq]~=0.9.0->aiida-core~=2.0->aiida-castep) (7.1.0)\nRequirement already satisfied: propcache>=0.2.1 in ./.local/lib/python3.10/site-packages (from yarl->aio-pika~=9.5.0->kiwipy[rmq]~=0.9.0->aiida-core~=2.0->aiida-castep) (0.5.4)\nDownloading aiida_castep-2.0.1-py3-none-any.whl (159 kB)\nDownloading castepinput-0.1.6-py3-none-any.whl (12 kB)\nDownloading ase-3.29.0-py3-none-any.whl (3.0 MB)\n   \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 3.0/3.0 MB 92.4 MB/s  0:00:00\nDownloading castepxbin-0.2.0-py3-none-any.whl (19 kB)\nDownloading numpy-1.26.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (18.2 MB)\n   \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 18.2/18.2 MB 156.4 MB/s  0:00:00\nDownloading scipy-1.15.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (37.7 MB)\n   \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 37.7/37.7 MB 67.9 MB/s  0:00:00\nDownloading seekpath-1.9.7-py2.py3-none-any.whl (86 kB)\nDownloading six-1.17.0-py2.py3-none-any.whl (11 kB)\nDownloading future-1.0.0-py3-none-any.whl (491 kB)\nDownloading matplotlib-3.10.9-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (8.8 MB)\n   \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 8.8/8.8 MB 180.6 MB/s  0:00:00\nDownloading contourpy-1.3.2-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (325 kB)\nDownloading cycler-0.12.1-py3-none-any.whl (8.3 kB)\nDownloading fonttools-4.65.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (5.3 MB)\n   \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 5.3/5.3 MB 167.6 MB/s  0:00:00\nDownloading kiwisolver-1.5.1-cp310-cp310-manylinux_2_12_x86_64.manylinux2010_x86_64.whl (1.6 MB)\n   \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 1.6/1.6 MB 78.6 MB/s  0:00:00\nDownloading pillow-12.3.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (6.9 MB)\n   \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 6.9/6.9 MB 203.0 MB/s  0:00:00\nDownloading pyparsing-3.3.4-py3-none-any.whl (124 kB)\nDownloading python_dateutil-3.0.0-py2.py3-none-any.whl (94 kB)\nDownloading spglib-2.7.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (959 kB)\n   \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 959.7/959.7 kB 235.7 MB/s  0:00:00\nDownloading deepdiff-9.1.0-py3-none-any.whl (184 kB)\nDownloading cachebox-5.2.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (395 kB)\nDownloading orderly_set-5.5.0-py3-none-any.whl (13 kB)\nDownloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)\nInstalling collected packages: tzdata, six, pyparsing, pillow, orderly-set, numpy, kiwisolver, future, fonttools, cycler, cachebox, spglib, scipy, python-dateutil, deepdiff, contourpy, castepinput, seekpath, matplotlib, castepxbin, ase, aiida-castep\n  Attempting uninstall: numpy\n    Found existing installation: numpy 2.2.6\n    Uninstalling numpy-2.2.6:\nERROR: Could not install packages due to an OSError: [Errno 39] Directory not empty: '/home/aiida/.local/lib/python3.10/site-packages/numpy/'\n\n\n</pre>"
+      ],
       "warnings": [
         "<a href='https://github.com/aiidateam/aiida-registry#W006'>W006</a>: 'development_status' key is deprecated. Use PyPI Trove classifiers in the plugin repository instead."
       ],
@@ -3612,7 +2581,7 @@
         }
       ],
       "pip_install_cmd": "pip install aiida-castep",
-      "is_installable": "True"
+      "is_installable": "False"
     },
     "aiida-catmap": {
       "code_home": "https://github.com/sudarshanv01/aiida-catmap",
@@ -3766,7 +2735,7 @@
       },
       "commits_count": 0,
       "errors": [
-        "<a href='https://github.com/aiidateam/aiida-registry#E001'>E001</a>: Failed to install plugin aiida-ce<pre>Collecting git+https://github.com/unkcpz/aiida-ce\n  Cloning https://github.com/unkcpz/aiida-ce to /tmp/pip-req-build-2ggvejr5\n  Running command git clone --filter=blob:none --quiet https://github.com/unkcpz/aiida-ce /tmp/pip-req-build-2ggvejr5\n  Resolved https://github.com/unkcpz/aiida-ce to commit 84cbc7c1e14af3cac5530e092e529bc84cfcfe6d\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Installing backend dependencies: started\n  Installing backend dependencies: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nINFO: pip is looking at multiple versions of aiida-ce to determine which version is compatible with other requirements. This could take a while.\nERROR: Cannot install aiida-ce==0.1.0 because these package versions have conflicting dependencies.\n\nThe conflict is caused by:\n    aiida-ce 0.1.0 depends on aiida-core<2.0.0 and >=1.5.0\n    The user requested (constraint) aiida-core==2.9.4\n\nAdditionally, some packages in these conflicts have no matching distributions available for your environment:\n    aiida-core\n\nTo fix this you could try to:\n1. loosen the range of package versions you've specified\n2. remove package versions to allow pip to attempt to solve the dependency conflict\n\nERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts\n</pre>"
+        "<a href='https://github.com/aiidateam/aiida-registry#E001'>E001</a>: Failed to install plugin aiida-ce<pre>Collecting git+https://github.com/unkcpz/aiida-ce\n  Cloning https://github.com/unkcpz/aiida-ce to /tmp/pip-req-build-p9a2cvde\n  Running command git clone --filter=blob:none --quiet https://github.com/unkcpz/aiida-ce /tmp/pip-req-build-p9a2cvde\n  Resolved https://github.com/unkcpz/aiida-ce to commit 84cbc7c1e14af3cac5530e092e529bc84cfcfe6d\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Installing backend dependencies: started\n  Installing backend dependencies: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nINFO: pip is looking at multiple versions of aiida-ce to determine which version is compatible with other requirements. This could take a while.\nERROR: Cannot install aiida-ce==0.1.0 because these package versions have conflicting dependencies.\n\nThe conflict is caused by:\n    aiida-ce 0.1.0 depends on aiida-core<2.0.0 and >=1.5.0\n    The user requested (constraint) aiida-core==2.9.4\n\nAdditionally, some packages in these conflicts have no matching distributions available for your environment:\n    aiida-core\n\nTo fix this you could try to:\n1. loosen the range of package versions you've specified\n2. remove package versions to allow pip to attempt to solve the dependency conflict\n\nERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts\n</pre>"
       ],
       "warnings": [
         "<a href='https://github.com/aiidateam/aiida-registry#W006'>W006</a>: 'development_status' key is deprecated. Use PyPI Trove classifiers in the plugin repository instead."
@@ -3838,7 +2807,7 @@
       },
       "commits_count": 0,
       "errors": [
-        "<a href='https://github.com/aiidateam/aiida-registry#E001'>E001</a>: Failed to install plugin aiida-champ<pre>Collecting aiida-champ\n  Downloading aiida-champ-1.2.6.tar.gz (10 kB)\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Installing backend dependencies: started\n  Installing backend dependencies: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nINFO: pip is looking at multiple versions of aiida-champ to determine which version is compatible with other requirements. This could take a while.\nERROR: Cannot install aiida-champ==1.2.6 because these package versions have conflicting dependencies.\n\nThe conflict is caused by:\n    aiida-champ 1.2.6 depends on aiida-core<2.0.0 and >=1.1.0\n    The user requested (constraint) aiida-core==2.9.4\n\nAdditionally, some packages in these conflicts have no matching distributions available for your environment:\n    aiida-core\n\nTo fix this you could try to:\n1. loosen the range of package versions you've specified\n2. remove package versions to allow pip to attempt to solve the dependency conflict\n\nERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts\n</pre>"
+        "<a href='https://github.com/aiidateam/aiida-registry#E001'>E001</a>: Failed to install plugin aiida-champ<pre>Collecting aiida-champ\n  Downloading aiida-champ-1.2.6.tar.gz (10 kB)\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Installing backend dependencies: started\n  Installing backend dependencies: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nINFO: pip is looking at multiple versions of aiida-champ to determine which version is compatible with other requirements. This could take a while.\nERROR: Cannot install aiida-champ==1.2.6 because these package versions have conflicting dependencies.\nERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts\n\nThe conflict is caused by:\n    aiida-champ 1.2.6 depends on aiida-core<2.0.0 and >=1.1.0\n    The user requested (constraint) aiida-core==2.9.4\n\nAdditionally, some packages in these conflicts have no matching distributions available for your environment:\n    aiida-core\n\nTo fix this you could try to:\n1. loosen the range of package versions you've specified\n2. remove package versions to allow pip to attempt to solve the dependency conflict\n\n</pre>"
       ],
       "warnings": [
         "<a href='https://github.com/aiidateam/aiida-registry#W019'>W019</a>: No <code>bdist_wheel</code> available for PyPI release.",
@@ -6971,7 +5940,7 @@
           "verdi": "aiida.cmdline.commands.cmd_verdi:verdi"
         }
       },
-      "commits_count": 717,
+      "commits_count": 715,
       "errors": [],
       "warnings": [
         "<a href='https://github.com/aiidateam/aiida-registry#W006'>W006</a>: 'development_status' key is deprecated. Use PyPI Trove classifiers in the plugin repository instead."
@@ -7516,7 +6485,7 @@
       },
       "commits_count": 32,
       "errors": [
-        "<a href='https://github.com/aiidateam/aiida-registry#E001'>E001</a>: Failed to install plugin aiida-crystal-dft<pre>Collecting git+https://github.com/tilde-lab/aiida-crystal-dft\n  Cloning https://github.com/tilde-lab/aiida-crystal-dft to /tmp/pip-req-build-3pf91af1\n  Running command git clone --filter=blob:none --quiet https://github.com/tilde-lab/aiida-crystal-dft /tmp/pip-req-build-3pf91af1\n  Resolved https://github.com/tilde-lab/aiida-crystal-dft to commit 693eecbe18aa8a0cb8c5b98b46d384775f5b9834\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nRequirement already satisfied: numpy>=1.17.5 in ./.local/lib/python3.10/site-packages (from aiida-crystal-dft==0.9.8) (2.2.6)\nCollecting scipy>=1.2.1 (from aiida-crystal-dft==0.9.8)\n  Downloading scipy-1.15.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (61 kB)\nINFO: pip is looking at multiple versions of aiida-crystal-dft to determine which version is compatible with other requirements. This could take a while.\nERROR: Cannot install aiida-crystal-dft==0.9.8 because these package versions have conflicting dependencies.\nERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts\n\nThe conflict is caused by:\n    aiida-crystal-dft 0.9.8 depends on aiida-core<2.9.0\n    The user requested (constraint) aiida-core==2.9.4\n\nAdditionally, some packages in these conflicts have no matching distributions available for your environment:\n    aiida-core\n\nTo fix this you could try to:\n1. loosen the range of package versions you've specified\n2. remove package versions to allow pip to attempt to solve the dependency conflict\n\n</pre>"
+        "<a href='https://github.com/aiidateam/aiida-registry#E001'>E001</a>: Failed to install plugin aiida-crystal-dft<pre>Collecting git+https://github.com/tilde-lab/aiida-crystal-dft\n  Cloning https://github.com/tilde-lab/aiida-crystal-dft to /tmp/pip-req-build-4x__svtt\n  Running command git clone --filter=blob:none --quiet https://github.com/tilde-lab/aiida-crystal-dft /tmp/pip-req-build-4x__svtt\n  Resolved https://github.com/tilde-lab/aiida-crystal-dft to commit 693eecbe18aa8a0cb8c5b98b46d384775f5b9834\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nRequirement already satisfied: numpy>=1.17.5 in ./.local/lib/python3.10/site-packages (from aiida-crystal-dft==0.9.8) (2.2.6)\nCollecting scipy>=1.2.1 (from aiida-crystal-dft==0.9.8)\n  Downloading scipy-1.15.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (61 kB)\nINFO: pip is looking at multiple versions of aiida-crystal-dft to determine which version is compatible with other requirements. This could take a while.\nERROR: Cannot install aiida-crystal-dft==0.9.8 because these package versions have conflicting dependencies.\n\nThe conflict is caused by:\n    aiida-crystal-dft 0.9.8 depends on aiida-core<2.9.0\n    The user requested (constraint) aiida-core==2.9.4\n\nAdditionally, some packages in these conflicts have no matching distributions available for your environment:\n    aiida-core\n\nTo fix this you could try to:\n1. loosen the range of package versions you've specified\n2. remove package versions to allow pip to attempt to solve the dependency conflict\n\nERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts\n</pre>"
       ],
       "warnings": [
         "<a href='https://github.com/aiidateam/aiida-registry#W006'>W006</a>: 'development_status' key is deprecated. Use PyPI Trove classifiers in the plugin repository instead."
@@ -7715,7 +6684,7 @@
       "commits_count": 0,
       "development_status": "beta",
       "errors": [
-        "<a href='https://github.com/aiidateam/aiida-registry#E001'>E001</a>: Failed to install plugin aiida-cusp<pre>Collecting https://pypi.org/project/aiida-cusp\n  Downloading aiida-cusp (3.0 kB)\n  ERROR: Cannot unpack file /tmp/pip-unpack-ahz7k848/aiida-cusp (downloaded from /tmp/pip-req-build-h_7uwrxe, content-type: text/html; charset=utf-8); cannot detect archive format\nERROR: Cannot determine archive format of /tmp/pip-req-build-h_7uwrxe\n</pre>"
+        "<a href='https://github.com/aiidateam/aiida-registry#E001'>E001</a>: Failed to install plugin aiida-cusp<pre>Collecting https://pypi.org/project/aiida-cusp\n  Downloading aiida-cusp (3.0 kB)\n  ERROR: Cannot unpack file /tmp/pip-unpack-3cnvwu18/aiida-cusp (downloaded from /tmp/pip-req-build-oz6jcol1, content-type: text/html; charset=utf-8); cannot detect archive format\nERROR: Cannot determine archive format of /tmp/pip-req-build-oz6jcol1\n</pre>"
       ],
       "warnings": [
         "<a href='https://github.com/aiidateam/aiida-registry#W010'>W010</a>: Entry point 'potcar' does not start with prefix 'cusp.'"
@@ -8469,7 +7438,7 @@
       },
       "commits_count": 0,
       "errors": [
-        "<a href='https://github.com/aiidateam/aiida-registry#E001'>E001</a>: Failed to install plugin aiida-diff<pre>Collecting aiida-diff-0.1.0a0\n  Cloning https://github.com/aiidateam/aiida-diff to /tmp/pip-install-o14rrlv2/aiida-diff-0-1-0a0_f3c0d998479d430cbff734716b751c00\n  Running command git clone --filter=blob:none --quiet https://github.com/aiidateam/aiida-diff /tmp/pip-install-o14rrlv2/aiida-diff-0-1-0a0_f3c0d998479d430cbff734716b751c00\n  Resolved https://github.com/aiidateam/aiida-diff to commit f9b151e11634b16e6a42d5445da23735415872e0\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\n  WARNING: Generating metadata for package aiida-diff-0.1.0a0 produced metadata for project name aiida-diff. Fix your #egg=aiida-diff-0.1.0a0 fragments.\nDiscarding git+https://github.com/aiidateam/aiida-diff#egg=aiida-diff-0.1.0a0: Requested aiida-diff from git+https://github.com/aiidateam/aiida-diff#egg=aiida-diff-0.1.0a0 has inconsistent name: expected 'aiida-diff-0-1-0a0', but metadata has 'aiida-diff'\nERROR: Could not find a version that satisfies the requirement aiida-diff-0-1-0a0 (unavailable) (from versions: none)\nERROR: No matching distribution found for aiida-diff-0-1-0a0 (unavailable)\n</pre>"
+        "<a href='https://github.com/aiidateam/aiida-registry#E001'>E001</a>: Failed to install plugin aiida-diff<pre>Collecting aiida-diff-0.1.0a0\n  Cloning https://github.com/aiidateam/aiida-diff to /tmp/pip-install-zu1q34w0/aiida-diff-0-1-0a0_2afbaf419e61479abb58c30c8f23b5b3\n  Running command git clone --filter=blob:none --quiet https://github.com/aiidateam/aiida-diff /tmp/pip-install-zu1q34w0/aiida-diff-0-1-0a0_2afbaf419e61479abb58c30c8f23b5b3\n  Resolved https://github.com/aiidateam/aiida-diff to commit f9b151e11634b16e6a42d5445da23735415872e0\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\n  WARNING: Generating metadata for package aiida-diff-0.1.0a0 produced metadata for project name aiida-diff. Fix your #egg=aiida-diff-0.1.0a0 fragments.\nDiscarding git+https://github.com/aiidateam/aiida-diff#egg=aiida-diff-0.1.0a0: Requested aiida-diff from git+https://github.com/aiidateam/aiida-diff#egg=aiida-diff-0.1.0a0 has inconsistent name: expected 'aiida-diff-0-1-0a0', but metadata has 'aiida-diff'\nERROR: Could not find a version that satisfies the requirement aiida-diff-0-1-0a0 (unavailable) (from versions: none)\nERROR: No matching distribution found for aiida-diff-0-1-0a0 (unavailable)\n</pre>"
       ],
       "warnings": [
         "<a href='https://github.com/aiidateam/aiida-registry#W005'>W005</a>: Development status in classifiers (alpha) does not match development_status in metadata (stable)",
@@ -9826,7 +8795,7 @@
       "commits_count": 0,
       "development_status": "pre-alpha",
       "errors": [
-        "<a href='https://github.com/aiidateam/aiida-registry#E001'>E001</a>: Failed to install plugin aiida-fenics<pre>Collecting git+https://github.com/broeder-j/aiida-fenics\n  Cloning https://github.com/broeder-j/aiida-fenics to /tmp/pip-req-build-qqvszhuw\n  Running command git clone --filter=blob:none --quiet https://github.com/broeder-j/aiida-fenics /tmp/pip-req-build-qqvszhuw\n  Resolved https://github.com/broeder-j/aiida-fenics to commit eae053f7c82889a15fe19c3909d303f923fcf79e\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nINFO: pip is looking at multiple versions of aiida-fenics to determine which version is compatible with other requirements. This could take a while.\nERROR: Cannot install aiida-fenics==0.1.0 because these package versions have conflicting dependencies.\n\nThe conflict is caused by:\n    aiida-fenics 0.1.0 depends on aiida-core~=1.6\n    The user requested (constraint) aiida-core==2.9.4\n\nAdditionally, some packages in these conflicts have no matching distributions available for your environment:\n    aiida-core\n\nTo fix this you could try to:\n1. loosen the range of package versions you've specified\n2. remove package versions to allow pip to attempt to solve the dependency conflict\n\nERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts\n</pre>"
+        "<a href='https://github.com/aiidateam/aiida-registry#E001'>E001</a>: Failed to install plugin aiida-fenics<pre>Collecting git+https://github.com/broeder-j/aiida-fenics\n  Cloning https://github.com/broeder-j/aiida-fenics to /tmp/pip-req-build-hkqjkrh_\n  Running command git clone --filter=blob:none --quiet https://github.com/broeder-j/aiida-fenics /tmp/pip-req-build-hkqjkrh_\n  Resolved https://github.com/broeder-j/aiida-fenics to commit eae053f7c82889a15fe19c3909d303f923fcf79e\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nINFO: pip is looking at multiple versions of aiida-fenics to determine which version is compatible with other requirements. This could take a while.\nERROR: Cannot install aiida-fenics==0.1.0 because these package versions have conflicting dependencies.\n\nThe conflict is caused by:\n    aiida-fenics 0.1.0 depends on aiida-core~=1.6\n    The user requested (constraint) aiida-core==2.9.4\n\nAdditionally, some packages in these conflicts have no matching distributions available for your environment:\n    aiida-core\n\nTo fix this you could try to:\n1. loosen the range of package versions you've specified\n2. remove package versions to allow pip to attempt to solve the dependency conflict\n\nERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts\n</pre>"
       ],
       "warnings": [],
       "summaryinfo": [
@@ -14432,7 +13401,7 @@
       "commits_count": 0,
       "development_status": "alpha",
       "errors": [
-        "<a href='https://github.com/aiidateam/aiida-registry#E001'>E001</a>: Failed to install plugin aiida-graphql<pre>Collecting aiida-graphql\n  Downloading aiida_graphql-0.0.2-py3-none-any.whl.metadata (3.3 kB)\nCollecting aiida<2.0.0,>=1.0.0b6 (from aiida-graphql)\n  Downloading aiida-1.0.1.tar.gz (2.8 kB)\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nCollecting strawberry-graphql<0.17.0,>=0.16.7 (from aiida-graphql)\n  Downloading strawberry_graphql-0.16.10-py3-none-any.whl.metadata (4.0 kB)\nRequirement already satisfied: aiida-core in ./.local/lib/python3.10/site-packages (from aiida<2.0.0,>=1.0.0b6->aiida-graphql) (2.9.4)\nCollecting click<8.0,>=7.0 (from strawberry-graphql<0.17.0,>=0.16.7->aiida-graphql)\n  Downloading click-7.1.2-py2.py3-none-any.whl.metadata (2.9 kB)\nCollecting graphql-core<4.0.0,>=3.0.0a0 (from strawberry-graphql<0.17.0,>=0.16.7->aiida-graphql)\n  Downloading graphql_core-3.3.2-py3-none-any.whl.metadata (11 kB)\nCollecting hupper<2.0,>=1.5 (from strawberry-graphql<0.17.0,>=0.16.7->aiida-graphql)\n  Downloading hupper-1.12.1-py3-none-any.whl.metadata (3.7 kB)\nRequirement already satisfied: pygments<3.0,>=2.3 in ./.local/lib/python3.10/site-packages (from strawberry-graphql<0.17.0,>=0.16.7->aiida-graphql) (2.21.0)\nCollecting starlette==0.12.10 (from strawberry-graphql<0.17.0,>=0.16.7->aiida-graphql)\n  Downloading starlette-0.12.10.tar.gz (46 kB)\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nCollecting uvicorn==0.10.0 (from strawberry-graphql<0.17.0,>=0.16.7->aiida-graphql)\n  Downloading uvicorn-0.10.0.tar.gz (26 kB)\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nCollecting h11==0.8.* (from uvicorn==0.10.0->strawberry-graphql<0.17.0,>=0.16.7->aiida-graphql)\n  Downloading h11-0.8.1-py2.py3-none-any.whl.metadata (8.0 kB)\nCollecting websockets==8.* (from uvicorn==0.10.0->strawberry-graphql<0.17.0,>=0.16.7->aiida-graphql)\n  Downloading websockets-8.1.tar.gz (58 kB)\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nCollecting httptools==0.0.13 (from uvicorn==0.10.0->strawberry-graphql<0.17.0,>=0.16.7->aiida-graphql)\n  Downloading httptools-0.0.13.tar.gz (104 kB)\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nCollecting uvloop==0.14.0rc2 (from uvicorn==0.10.0->strawberry-graphql<0.17.0,>=0.16.7->aiida-graphql)\n  Downloading uvloop-0.14.0rc2.tar.gz (2.0 MB)\n     \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 2.0/2.0 MB 67.2 MB/s  0:00:00\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nRequirement already satisfied: alembic~=1.8 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (1.20.1)\nRequirement already satisfied: archive-path~=0.4.2 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (0.4.2)\nRequirement already satisfied: asyncssh~=2.22 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (2.24.1)\nRequirement already satisfied: circus~=0.19.0 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (0.19.0)\nRequirement already satisfied: click-spinner~=0.1.8 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (0.1.11)\nINFO: pip is looking at multiple versions of aiida-core to determine which version is compatible with other requirements. This could take a while.\nCollecting strawberry-graphql<0.17.0,>=0.16.7 (from aiida-graphql)\n  Downloading strawberry_graphql-0.16.9-py3-none-any.whl.metadata (4.0 kB)\nCollecting uvicorn==0.9.1 (from strawberry-graphql<0.17.0,>=0.16.7->aiida-graphql)\n  Downloading uvicorn-0.9.1.tar.gz (25 kB)\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nCollecting uvloop==0.* (from uvicorn==0.9.1->strawberry-graphql<0.17.0,>=0.16.7->aiida-graphql)\n  Downloading uvloop-0.24.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (4.9 kB)\nCollecting strawberry-graphql<0.17.0,>=0.16.7 (from aiida-graphql)\n  Downloading strawberry_graphql-0.16.8-py3-none-any.whl.metadata (4.0 kB)\nRequirement already satisfied: click<8.3,>=8.1.0 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (8.2.1)\nRequirement already satisfied: disk-objectstore~=1.5.0 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (1.5.0)\nRequirement already satisfied: docstring-parser in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (0.18.0)\nRequirement already satisfied: graphviz~=0.19 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (0.21)\nRequirement already satisfied: importlib-metadata~=6.0 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (6.11.0)\nRequirement already satisfied: plumpy~=0.26.0 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (0.26.1)\nRequirement already satisfied: ipython>=7.6 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (8.39.0)\nRequirement already satisfied: jedi<0.19 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (0.18.2)\nRequirement already satisfied: jinja2~=3.0 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (3.1.6)\nRequirement already satisfied: kiwipy~=0.9.0 in ./.local/lib/python3.10/site-packages (from kiwipy[rmq]~=0.9.0->aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (0.9.0)\nRequirement already satisfied: numpy<3,>=1.21 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (2.2.6)\nRequirement already satisfied: paramiko~=3.0 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (3.5.1)\nRequirement already satisfied: pgsu~=0.3.0 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (0.3.0)\nRequirement already satisfied: psutil~=7.0 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (7.2.2)\nRequirement already satisfied: psycopg<4,>=3.0.2 in ./.local/lib/python3.10/site-packages (from psycopg[binary]<4,>=3.0.2->aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (3.3.6)\nRequirement already satisfied: pydantic~=2.12 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (2.14.1)\nRequirement already satisfied: pytz~=2021.1 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (2021.3)\nRequirement already satisfied: pyyaml~=6.0 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (6.0.3)\nRequirement already satisfied: requests~=2.0 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (2.34.2)\nRequirement already satisfied: sqlalchemy<3,>=2.0.20 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (2.0.55)\nRequirement already satisfied: tabulate<0.10.0,>=0.9.0 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (0.9.0)\nRequirement already satisfied: tqdm~=4.45 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (4.70.1)\nRequirement already satisfied: typing-extensions~=4.13 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (4.16.0)\nRequirement already satisfied: upf_to_json~=0.9.2 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (0.9.5)\nRequirement already satisfied: wrapt~=1.11 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (1.17.3)\nINFO: pip is looking at multiple versions of strawberry-graphql to determine which version is compatible with other requirements. This could take a while.\n  Downloading strawberry_graphql-0.16.7-py3-none-any.whl.metadata (4.0 kB)\nCollecting aiida-core (from aiida<2.0.0,>=1.0.0b6->aiida-graphql)\n  Downloading aiida_core-2.9.4-py3-none-any.whl.metadata (12 kB)\nCollecting aiida<2.0.0,>=1.0.0b6 (from aiida-graphql)\n  Downloading aiida-1.0.0.tar.gz (1.9 kB)\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nINFO: pip is looking at multiple versions of aiida to determine which version is compatible with other requirements. This could take a while.\n  Downloading aiida-1.0.0b6.tar.gz (2.6 kB)\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nCollecting aiida-graphql\n  Downloading aiida_graphql-0.0.1-py3-none-any.whl.metadata (3.4 kB)\nCollecting strawberry-graphql<0.17.0,>=0.16.5 (from aiida-graphql)\n  Downloading strawberry_graphql-0.16.6-py3-none-any.whl.metadata (4.0 kB)\n  Downloading strawberry_graphql-0.16.5-py3-none-any.whl.metadata (4.0 kB)\nINFO: pip is still looking at multiple versions of strawberry-graphql to determine which version is compatible with other requirements. This could take a while.\nINFO: pip is still looking at multiple versions of aiida-core to determine which version is compatible with other requirements. This could take a while.\nCollecting uvicorn==0.9.0 (from strawberry-graphql<0.17.0,>=0.16.5->aiida-graphql)\n  Downloading uvicorn-0.9.0.tar.gz (24 kB)\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nCollecting hupper<2.0,>=1.5 (from strawberry-graphql<0.17.0,>=0.16.7->aiida-graphql)\n  Downloading hupper-1.12-py3-none-any.whl.metadata (3.6 kB)\nCollecting h11==0.8.* (from uvicorn==0.10.0->strawberry-graphql<0.17.0,>=0.16.7->aiida-graphql)\n  Downloading h11-0.8.0-py2.py3-none-any.whl.metadata (8.0 kB)\nINFO: This is taking longer than usual. You might need to provide the dependency resolver with stricter constraints to reduce runtime. See https://pip.pypa.io/warnings/backtracking for guidance. If you want to abort this run, press Ctrl + C.\nCollecting graphql-core<4.0.0,>=3.0.0a0 (from strawberry-graphql<0.17.0,>=0.16.7->aiida-graphql)\n  Downloading graphql_core-3.3.1-py3-none-any.whl.metadata (11 kB)\nCollecting click<8.0,>=7.0 (from strawberry-graphql<0.17.0,>=0.16.7->aiida-graphql)\n  Downloading click-7.1.1-py2.py3-none-any.whl.metadata (2.9 kB)\nINFO: pip is still looking at multiple versions of aiida to determine which version is compatible with other requirements. This could take a while.\nINFO: This is taking longer than usual. You might need to provide the dependency resolver with stricter constraints to reduce runtime. See https://pip.pypa.io/warnings/backtracking for guidance. If you want to abort this run, press Ctrl + C.\nINFO: This is taking longer than usual. You might need to provide the dependency resolver with stricter constraints to reduce runtime. See https://pip.pypa.io/warnings/backtracking for guidance. If you want to abort this run, press Ctrl + C.\nERROR: Cannot install aiida-graphql because these package versions have conflicting dependencies.\n\nThe conflict is caused by:\n    aiida 1.0.0 depends on aiida-core==1.0\n    aiida 1.0.0b6 depends on aiida-core==1.0.0b6\n    The user requested (constraint) aiida-core==2.9.4\n\nAdditionally, some packages in these conflicts have no matching distributions available for your environment:\n    aiida-core\n\nTo fix this you could try to:\n1. loosen the range of package versions you've specified\n2. remove package versions to allow pip to attempt to solve the dependency conflict\n\nERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts\n</pre>"
+        "<a href='https://github.com/aiidateam/aiida-registry#E001'>E001</a>: Failed to install plugin aiida-graphql<pre>Collecting aiida-graphql\n  Downloading aiida_graphql-0.0.2-py3-none-any.whl.metadata (3.3 kB)\nCollecting aiida<2.0.0,>=1.0.0b6 (from aiida-graphql)\n  Downloading aiida-1.0.1.tar.gz (2.8 kB)\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nCollecting strawberry-graphql<0.17.0,>=0.16.7 (from aiida-graphql)\n  Downloading strawberry_graphql-0.16.10-py3-none-any.whl.metadata (4.0 kB)\nRequirement already satisfied: aiida-core in ./.local/lib/python3.10/site-packages (from aiida<2.0.0,>=1.0.0b6->aiida-graphql) (2.9.4)\nCollecting click<8.0,>=7.0 (from strawberry-graphql<0.17.0,>=0.16.7->aiida-graphql)\n  Downloading click-7.1.2-py2.py3-none-any.whl.metadata (2.9 kB)\nCollecting graphql-core<4.0.0,>=3.0.0a0 (from strawberry-graphql<0.17.0,>=0.16.7->aiida-graphql)\n  Downloading graphql_core-3.3.2-py3-none-any.whl.metadata (11 kB)\nCollecting hupper<2.0,>=1.5 (from strawberry-graphql<0.17.0,>=0.16.7->aiida-graphql)\n  Downloading hupper-1.12.1-py3-none-any.whl.metadata (3.7 kB)\nRequirement already satisfied: pygments<3.0,>=2.3 in ./.local/lib/python3.10/site-packages (from strawberry-graphql<0.17.0,>=0.16.7->aiida-graphql) (2.21.0)\nCollecting starlette==0.12.10 (from strawberry-graphql<0.17.0,>=0.16.7->aiida-graphql)\n  Downloading starlette-0.12.10.tar.gz (46 kB)\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nCollecting uvicorn==0.10.0 (from strawberry-graphql<0.17.0,>=0.16.7->aiida-graphql)\n  Downloading uvicorn-0.10.0.tar.gz (26 kB)\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nCollecting h11==0.8.* (from uvicorn==0.10.0->strawberry-graphql<0.17.0,>=0.16.7->aiida-graphql)\n  Downloading h11-0.8.1-py2.py3-none-any.whl.metadata (8.0 kB)\nCollecting websockets==8.* (from uvicorn==0.10.0->strawberry-graphql<0.17.0,>=0.16.7->aiida-graphql)\n  Downloading websockets-8.1.tar.gz (58 kB)\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nCollecting httptools==0.0.13 (from uvicorn==0.10.0->strawberry-graphql<0.17.0,>=0.16.7->aiida-graphql)\n  Downloading httptools-0.0.13.tar.gz (104 kB)\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nCollecting uvloop==0.14.0rc2 (from uvicorn==0.10.0->strawberry-graphql<0.17.0,>=0.16.7->aiida-graphql)\n  Downloading uvloop-0.14.0rc2.tar.gz (2.0 MB)\n     \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 2.0/2.0 MB 20.2 MB/s  0:00:00\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nRequirement already satisfied: alembic~=1.8 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (1.20.1)\nRequirement already satisfied: archive-path~=0.4.2 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (0.4.2)\nRequirement already satisfied: asyncssh~=2.22 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (2.24.1)\nRequirement already satisfied: circus~=0.19.0 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (0.19.0)\nRequirement already satisfied: click-spinner~=0.1.8 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (0.1.11)\nINFO: pip is looking at multiple versions of aiida-core to determine which version is compatible with other requirements. This could take a while.\nCollecting strawberry-graphql<0.17.0,>=0.16.7 (from aiida-graphql)\n  Downloading strawberry_graphql-0.16.9-py3-none-any.whl.metadata (4.0 kB)\nCollecting uvicorn==0.9.1 (from strawberry-graphql<0.17.0,>=0.16.7->aiida-graphql)\n  Downloading uvicorn-0.9.1.tar.gz (25 kB)\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nCollecting uvloop==0.* (from uvicorn==0.9.1->strawberry-graphql<0.17.0,>=0.16.7->aiida-graphql)\n  Downloading uvloop-0.24.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (4.9 kB)\nCollecting strawberry-graphql<0.17.0,>=0.16.7 (from aiida-graphql)\n  Downloading strawberry_graphql-0.16.8-py3-none-any.whl.metadata (4.0 kB)\nRequirement already satisfied: click<8.3,>=8.1.0 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (8.2.1)\nRequirement already satisfied: disk-objectstore~=1.5.0 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (1.5.0)\nRequirement already satisfied: docstring-parser in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (0.18.0)\nRequirement already satisfied: graphviz~=0.19 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (0.21)\nRequirement already satisfied: importlib-metadata~=6.0 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (6.11.0)\nRequirement already satisfied: plumpy~=0.26.0 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (0.26.1)\nRequirement already satisfied: ipython>=7.6 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (8.39.0)\nRequirement already satisfied: jedi<0.19 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (0.18.2)\nRequirement already satisfied: jinja2~=3.0 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (3.1.6)\nRequirement already satisfied: kiwipy~=0.9.0 in ./.local/lib/python3.10/site-packages (from kiwipy[rmq]~=0.9.0->aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (0.9.0)\nRequirement already satisfied: numpy<3,>=1.21 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (2.2.6)\nRequirement already satisfied: paramiko~=3.0 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (3.5.1)\nRequirement already satisfied: pgsu~=0.3.0 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (0.3.0)\nRequirement already satisfied: psutil~=7.0 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (7.2.2)\nRequirement already satisfied: psycopg<4,>=3.0.2 in ./.local/lib/python3.10/site-packages (from psycopg[binary]<4,>=3.0.2->aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (3.3.6)\nRequirement already satisfied: pydantic~=2.12 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (2.14.1)\nRequirement already satisfied: pytz~=2021.1 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (2021.3)\nRequirement already satisfied: pyyaml~=6.0 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (6.0.3)\nRequirement already satisfied: requests~=2.0 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (2.34.2)\nRequirement already satisfied: sqlalchemy<3,>=2.0.20 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (2.0.55)\nRequirement already satisfied: tabulate<0.10.0,>=0.9.0 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (0.9.0)\nRequirement already satisfied: tqdm~=4.45 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (4.70.1)\nRequirement already satisfied: typing-extensions~=4.13 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (4.16.0)\nRequirement already satisfied: upf_to_json~=0.9.2 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (0.9.5)\nRequirement already satisfied: wrapt~=1.11 in ./.local/lib/python3.10/site-packages (from aiida-core->aiida<2.0.0,>=1.0.0b6->aiida-graphql) (1.17.3)\nINFO: pip is looking at multiple versions of strawberry-graphql to determine which version is compatible with other requirements. This could take a while.\n  Downloading strawberry_graphql-0.16.7-py3-none-any.whl.metadata (4.0 kB)\nCollecting aiida-core (from aiida<2.0.0,>=1.0.0b6->aiida-graphql)\n  Downloading aiida_core-2.9.4-py3-none-any.whl.metadata (12 kB)\nCollecting aiida<2.0.0,>=1.0.0b6 (from aiida-graphql)\n  Downloading aiida-1.0.0.tar.gz (1.9 kB)\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nINFO: pip is looking at multiple versions of aiida to determine which version is compatible with other requirements. This could take a while.\n  Downloading aiida-1.0.0b6.tar.gz (2.6 kB)\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nCollecting aiida-graphql\n  Downloading aiida_graphql-0.0.1-py3-none-any.whl.metadata (3.4 kB)\nCollecting strawberry-graphql<0.17.0,>=0.16.5 (from aiida-graphql)\n  Downloading strawberry_graphql-0.16.6-py3-none-any.whl.metadata (4.0 kB)\n  Downloading strawberry_graphql-0.16.5-py3-none-any.whl.metadata (4.0 kB)\nINFO: pip is still looking at multiple versions of strawberry-graphql to determine which version is compatible with other requirements. This could take a while.\nINFO: pip is still looking at multiple versions of aiida-core to determine which version is compatible with other requirements. This could take a while.\nCollecting uvicorn==0.9.0 (from strawberry-graphql<0.17.0,>=0.16.5->aiida-graphql)\n  Downloading uvicorn-0.9.0.tar.gz (24 kB)\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nCollecting hupper<2.0,>=1.5 (from strawberry-graphql<0.17.0,>=0.16.7->aiida-graphql)\n  Downloading hupper-1.12-py3-none-any.whl.metadata (3.6 kB)\nCollecting h11==0.8.* (from uvicorn==0.10.0->strawberry-graphql<0.17.0,>=0.16.7->aiida-graphql)\n  Downloading h11-0.8.0-py2.py3-none-any.whl.metadata (8.0 kB)\nINFO: This is taking longer than usual. You might need to provide the dependency resolver with stricter constraints to reduce runtime. See https://pip.pypa.io/warnings/backtracking for guidance. If you want to abort this run, press Ctrl + C.\nCollecting graphql-core<4.0.0,>=3.0.0a0 (from strawberry-graphql<0.17.0,>=0.16.7->aiida-graphql)\n  Downloading graphql_core-3.3.1-py3-none-any.whl.metadata (11 kB)\nCollecting click<8.0,>=7.0 (from strawberry-graphql<0.17.0,>=0.16.7->aiida-graphql)\n  Downloading click-7.1.1-py2.py3-none-any.whl.metadata (2.9 kB)\nINFO: pip is still looking at multiple versions of aiida to determine which version is compatible with other requirements. This could take a while.\nINFO: This is taking longer than usual. You might need to provide the dependency resolver with stricter constraints to reduce runtime. See https://pip.pypa.io/warnings/backtracking for guidance. If you want to abort this run, press Ctrl + C.\nINFO: This is taking longer than usual. You might need to provide the dependency resolver with stricter constraints to reduce runtime. See https://pip.pypa.io/warnings/backtracking for guidance. If you want to abort this run, press Ctrl + C.\nERROR: Cannot install aiida-graphql because these package versions have conflicting dependencies.\n\nThe conflict is caused by:\n    aiida 1.0.0 depends on aiida-core==1.0\n    aiida 1.0.0b6 depends on aiida-core==1.0.0b6\n    The user requested (constraint) aiida-core==2.9.4\n\nAdditionally, some packages in these conflicts have no matching distributions available for your environment:\n    aiida-core\n\nTo fix this you could try to:\n1. loosen the range of package versions you've specified\n2. remove package versions to allow pip to attempt to solve the dependency conflict\n\nERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts\n</pre>"
       ],
       "warnings": [
         "<a href='https://github.com/aiidateam/aiida-registry#W020'>W020</a>: Unable to read wheel file from PyPI release: <pre>No entry_points.txt found in wheel</pre>",
@@ -17441,7 +16410,7 @@
           }
         }
       },
-      "commits_count": 12,
+      "commits_count": 8,
       "development_status": "stable",
       "errors": [],
       "warnings": [
@@ -22679,7 +21648,7 @@
       },
       "commits_count": 0,
       "errors": [
-        "<a href='https://github.com/aiidateam/aiida-registry#E001'>E001</a>: Failed to install plugin aiida-lsmo<pre>Collecting git+https://github.com/lsmo-epfl/aiida-lsmo\n  Cloning https://github.com/lsmo-epfl/aiida-lsmo to /tmp/pip-req-build-5jmra3u0\n  Running command git clone --filter=blob:none --quiet https://github.com/lsmo-epfl/aiida-lsmo /tmp/pip-req-build-5jmra3u0\n  Resolved https://github.com/lsmo-epfl/aiida-lsmo to commit 6bf08fa42e545dadf889ea8095d7fcdd8d1be15c\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nINFO: pip is looking at multiple versions of aiida-lsmo to determine which version is compatible with other requirements. This could take a while.\nERROR: Cannot install aiida-lsmo==1.0.0 because these package versions have conflicting dependencies.\n\nThe conflict is caused by:\n    aiida-lsmo 1.0.0 depends on aiida-core~=1.0\n    The user requested (constraint) aiida-core==2.9.4\n\nAdditionally, some packages in these conflicts have no matching distributions available for your environment:\n    aiida-core\n\nTo fix this you could try to:\n1. loosen the range of package versions you've specified\n2. remove package versions to allow pip to attempt to solve the dependency conflict\n\nERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts\n</pre>"
+        "<a href='https://github.com/aiidateam/aiida-registry#E001'>E001</a>: Failed to install plugin aiida-lsmo<pre>Collecting git+https://github.com/lsmo-epfl/aiida-lsmo\n  Cloning https://github.com/lsmo-epfl/aiida-lsmo to /tmp/pip-req-build-tiu0jd5v\n  Running command git clone --filter=blob:none --quiet https://github.com/lsmo-epfl/aiida-lsmo /tmp/pip-req-build-tiu0jd5v\n  Resolved https://github.com/lsmo-epfl/aiida-lsmo to commit 6bf08fa42e545dadf889ea8095d7fcdd8d1be15c\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nINFO: pip is looking at multiple versions of aiida-lsmo to determine which version is compatible with other requirements. This could take a while.\nERROR: Cannot install aiida-lsmo==1.0.0 because these package versions have conflicting dependencies.\n\nThe conflict is caused by:\n    aiida-lsmo 1.0.0 depends on aiida-core~=1.0\n    The user requested (constraint) aiida-core==2.9.4\n\nAdditionally, some packages in these conflicts have no matching distributions available for your environment:\n    aiida-core\n\nTo fix this you could try to:\n1. loosen the range of package versions you've specified\n2. remove package versions to allow pip to attempt to solve the dependency conflict\n\nERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts\n</pre>"
       ],
       "warnings": [
         "<a href='https://github.com/aiidateam/aiida-registry#W003'>W003</a>: Missing classifier 'Framework :: AiiDA'",
@@ -22743,7 +21712,7 @@
       },
       "commits_count": 0,
       "errors": [
-        "<a href='https://github.com/aiidateam/aiida-registry#E001'>E001</a>: Failed to install plugin aiida-metavo-scheduler<pre>Collecting git+https://github.com/pzarabadip/aiida-metavo-scheduler\n  Cloning https://github.com/pzarabadip/aiida-metavo-scheduler to /tmp/pip-req-build-kgo50pjk\n  Running command git clone --filter=blob:none --quiet https://github.com/pzarabadip/aiida-metavo-scheduler /tmp/pip-req-build-kgo50pjk\n  Resolved https://github.com/pzarabadip/aiida-metavo-scheduler to commit 955697497641ca13e997431a8e925df6ec3a9eea\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nINFO: pip is looking at multiple versions of aiida-metavo-scheduler to determine which version is compatible with other requirements. This could take a while.\nERROR: Cannot install aiida-metavo-scheduler==1.0.0 because these package versions have conflicting dependencies.\n\nThe conflict is caused by:\n    aiida-metavo-scheduler 1.0.0 depends on aiida_core<1.6 and >=1.0.0\n    The user requested (constraint) aiida-core==2.9.4\n\nAdditionally, some packages in these conflicts have no matching distributions available for your environment:\n    aiida-core\n\nTo fix this you could try to:\n1. loosen the range of package versions you've specified\n2. remove package versions to allow pip to attempt to solve the dependency conflict\n\nERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts\n</pre>"
+        "<a href='https://github.com/aiidateam/aiida-registry#E001'>E001</a>: Failed to install plugin aiida-metavo-scheduler<pre>Collecting git+https://github.com/pzarabadip/aiida-metavo-scheduler\n  Cloning https://github.com/pzarabadip/aiida-metavo-scheduler to /tmp/pip-req-build-k8iknnnd\n  Running command git clone --filter=blob:none --quiet https://github.com/pzarabadip/aiida-metavo-scheduler /tmp/pip-req-build-k8iknnnd\n  Resolved https://github.com/pzarabadip/aiida-metavo-scheduler to commit 955697497641ca13e997431a8e925df6ec3a9eea\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nINFO: pip is looking at multiple versions of aiida-metavo-scheduler to determine which version is compatible with other requirements. This could take a while.\nERROR: Cannot install aiida-metavo-scheduler==1.0.0 because these package versions have conflicting dependencies.\n\nThe conflict is caused by:\n    aiida-metavo-scheduler 1.0.0 depends on aiida_core<1.6 and >=1.0.0\n    The user requested (constraint) aiida-core==2.9.4\n\nAdditionally, some packages in these conflicts have no matching distributions available for your environment:\n    aiida-core\n\nTo fix this you could try to:\n1. loosen the range of package versions you've specified\n2. remove package versions to allow pip to attempt to solve the dependency conflict\n\nERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts\n</pre>"
       ],
       "warnings": [
         "<a href='https://github.com/aiidateam/aiida-registry#W006'>W006</a>: 'development_status' key is deprecated. Use PyPI Trove classifiers in the plugin repository instead.",
@@ -23500,7 +22469,7 @@
       "commits_count": 47,
       "errors": [
         "<a href='https://github.com/aiidateam/aiida-registry#E004'>E004</a>: Unable to retrieve plugin metadata, retrieve plugin info from 'https://raw.githubusercontent.com/mpds-io/mpds-aiida/master/setup.json' failed.<pre>Traceback (most recent call last):\n  File \"/home/runner/work/aiida-registry/aiida-registry/aiida_registry/utils.py\", line 23, in fetch_file\n    response.raise_for_status()\n  File \"/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/site-packages/requests/models.py\", line 1021, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/mpds-io/mpds-aiida/master/setup.json\n</pre>",
-        "<a href='https://github.com/aiidateam/aiida-registry#E001'>E001</a>: Failed to install plugin aiida-mpds<pre>Collecting git+https://github.com/mpds-io/mpds-aiida\n  Cloning https://github.com/mpds-io/mpds-aiida to /tmp/pip-req-build-ur7lna7f\n  Running command git clone --filter=blob:none --quiet https://github.com/mpds-io/mpds-aiida /tmp/pip-req-build-ur7lna7f\n  Resolved https://github.com/mpds-io/mpds-aiida to commit 2ea5a9d731d4262a0a269649b70da3f79d0f7563\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nCollecting reentry>=1.3.1 (from mpds-aiida==0.11.5)\n  Using cached reentry-1.3.3-py3-none-any.whl.metadata (10 kB)\nRequirement already satisfied: numpy>=1.17.5 in ./.local/lib/python3.10/site-packages (from mpds-aiida==0.11.5) (2.2.6)\nCollecting ase>=3.19 (from mpds-aiida==0.11.5)\n  Downloading ase-3.29.0-py3-none-any.whl.metadata (4.4 kB)\nCollecting jsonschema<=3.2.0 (from mpds-aiida==0.11.5)\n  Downloading jsonschema-3.2.0-py2.py3-none-any.whl.metadata (7.8 kB)\nCollecting phonopy==2.19.1 (from mpds-aiida==0.11.5)\n  Downloading phonopy-2.19.1.tar.gz (3.7 MB)\n     \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 3.7/3.7 MB 96.4 MB/s  0:00:00\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nCollecting yascheduler>=1.0.12 (from mpds-aiida==0.11.5)\n  Downloading yascheduler-1.6.1-py3-none-any.whl.metadata (13 kB)\nCollecting aiida-phonopy>=1.2.0 (from mpds-aiida==0.11.5)\n  Downloading aiida_phonopy-1.8.0-py3-none-any.whl.metadata (6.6 kB)\nCollecting aiida-fleur>=2.0.0 (from mpds-aiida==0.11.5)\n  Downloading aiida_fleur-2.0.0-py3-none-any.whl.metadata (33 kB)\nINFO: pip is looking at multiple versions of mpds-aiida to determine which version is compatible with other requirements. This could take a while.\nERROR: Cannot install mpds-aiida==0.11.5 because these package versions have conflicting dependencies.\n\nThe conflict is caused by:\n    mpds-aiida 0.11.5 depends on aiida-core<2.9.0\n    The user requested (constraint) aiida-core==2.9.4\n\nAdditionally, some packages in these conflicts have no matching distributions available for your environment:\n    aiida-core\n\nTo fix this you could try to:\n1. loosen the range of package versions you've specified\n2. remove package versions to allow pip to attempt to solve the dependency conflict\n\nERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts\n</pre>"
+        "<a href='https://github.com/aiidateam/aiida-registry#E001'>E001</a>: Failed to install plugin aiida-mpds<pre>Collecting git+https://github.com/mpds-io/mpds-aiida\n  Cloning https://github.com/mpds-io/mpds-aiida to /tmp/pip-req-build-f5ry94fi\n  Running command git clone --filter=blob:none --quiet https://github.com/mpds-io/mpds-aiida /tmp/pip-req-build-f5ry94fi\n  Resolved https://github.com/mpds-io/mpds-aiida to commit 2ea5a9d731d4262a0a269649b70da3f79d0f7563\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nCollecting reentry>=1.3.1 (from mpds-aiida==0.11.5)\n  Using cached reentry-1.3.3-py3-none-any.whl.metadata (10 kB)\nRequirement already satisfied: numpy>=1.17.5 in ./.local/lib/python3.10/site-packages (from mpds-aiida==0.11.5) (2.2.6)\nCollecting ase>=3.19 (from mpds-aiida==0.11.5)\n  Downloading ase-3.29.0-py3-none-any.whl.metadata (4.4 kB)\nCollecting jsonschema<=3.2.0 (from mpds-aiida==0.11.5)\n  Downloading jsonschema-3.2.0-py2.py3-none-any.whl.metadata (7.8 kB)\nCollecting phonopy==2.19.1 (from mpds-aiida==0.11.5)\n  Downloading phonopy-2.19.1.tar.gz (3.7 MB)\n     \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 3.7/3.7 MB 12.8 MB/s  0:00:00\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nCollecting yascheduler>=1.0.12 (from mpds-aiida==0.11.5)\n  Downloading yascheduler-1.6.1-py3-none-any.whl.metadata (13 kB)\nCollecting aiida-phonopy>=1.2.0 (from mpds-aiida==0.11.5)\n  Downloading aiida_phonopy-1.8.0-py3-none-any.whl.metadata (6.6 kB)\nCollecting aiida-fleur>=2.0.0 (from mpds-aiida==0.11.5)\n  Downloading aiida_fleur-2.0.0-py3-none-any.whl.metadata (33 kB)\nINFO: pip is looking at multiple versions of mpds-aiida to determine which version is compatible with other requirements. This could take a while.\nERROR: Cannot install mpds-aiida==0.11.5 because these package versions have conflicting dependencies.\n\nThe conflict is caused by:\n    mpds-aiida 0.11.5 depends on aiida-core<2.9.0\n    The user requested (constraint) aiida-core==2.9.4\n\nAdditionally, some packages in these conflicts have no matching distributions available for your environment:\n    aiida-core\n\nTo fix this you could try to:\n1. loosen the range of package versions you've specified\n2. remove package versions to allow pip to attempt to solve the dependency conflict\n\nERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts\n</pre>"
       ],
       "warnings": [
         "<a href='https://github.com/aiidateam/aiida-registry#W002'>W002</a>: AiiDA version not found",
@@ -23930,7 +22899,7 @@
       },
       "commits_count": 84,
       "errors": [
-        "<a href='https://github.com/aiidateam/aiida-registry#E001'>E001</a>: Failed to install plugin aiida-nanotech-empa<pre>Collecting git+https://github.com/nanotech-empa/aiida-nanotech-empa\n  Cloning https://github.com/nanotech-empa/aiida-nanotech-empa to /tmp/pip-req-build-hbk7ec1f\n  Running command git clone --filter=blob:none --quiet https://github.com/nanotech-empa/aiida-nanotech-empa /tmp/pip-req-build-hbk7ec1f\n  Resolved https://github.com/nanotech-empa/aiida-nanotech-empa to commit 62de08f0f6b0deb8b192943dcbfd82d9973d0472\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nINFO: pip is looking at multiple versions of aiida-nanotech-empa to determine which version is compatible with other requirements. This could take a while.\nERROR: Package 'aiida-nanotech-empa' requires a different Python: 3.10.13 not in '>=3.12'\n</pre>"
+        "<a href='https://github.com/aiidateam/aiida-registry#E001'>E001</a>: Failed to install plugin aiida-nanotech-empa<pre>Collecting git+https://github.com/nanotech-empa/aiida-nanotech-empa\n  Cloning https://github.com/nanotech-empa/aiida-nanotech-empa to /tmp/pip-req-build-hgpvf4nn\n  Running command git clone --filter=blob:none --quiet https://github.com/nanotech-empa/aiida-nanotech-empa /tmp/pip-req-build-hgpvf4nn\n  Resolved https://github.com/nanotech-empa/aiida-nanotech-empa to commit 62de08f0f6b0deb8b192943dcbfd82d9973d0472\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nINFO: pip is looking at multiple versions of aiida-nanotech-empa to determine which version is compatible with other requirements. This could take a while.\nERROR: Package 'aiida-nanotech-empa' requires a different Python: 3.10.13 not in '>=3.12'\n</pre>"
       ],
       "warnings": [
         "<a href='https://github.com/aiidateam/aiida-registry#W005'>W005</a>: Development status in classifiers (stable) does not match development_status in metadata (beta)",
@@ -25122,7 +24091,7 @@
       "commits_count": 9,
       "errors": [
         "<a href='https://github.com/aiidateam/aiida-registry#E004'>E004</a>: Unable to retrieve plugin metadata, retrieve plugin info from 'https://raw.githubusercontent.com/pzarabadip/aiida-orca/master/setup.json' failed.<pre>Traceback (most recent call last):\n  File \"/home/runner/work/aiida-registry/aiida-registry/aiida_registry/utils.py\", line 23, in fetch_file\n    response.raise_for_status()\n  File \"/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/site-packages/requests/models.py\", line 1021, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/pzarabadip/aiida-orca/master/setup.json\n</pre>",
-        "<a href='https://github.com/aiidateam/aiida-registry#E001'>E001</a>: Failed to install plugin aiida-orca<pre>Collecting git+https://github.com/pzarabadip/aiida-orca\n  Cloning https://github.com/pzarabadip/aiida-orca to /tmp/pip-req-build-514wy823\n  Running command git clone --filter=blob:none --quiet https://github.com/pzarabadip/aiida-orca /tmp/pip-req-build-514wy823\n  Resolved https://github.com/pzarabadip/aiida-orca to commit 90e9a3b27de0f9767e89ee8903728fabf126b49c\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nINFO: pip is looking at multiple versions of aiida-orca to determine which version is compatible with other requirements. This could take a while.\nERROR: Package 'aiida-orca' requires a different Python: 3.10.13 not in '>=3.11'\n</pre>"
+        "<a href='https://github.com/aiidateam/aiida-registry#E001'>E001</a>: Failed to install plugin aiida-orca<pre>Collecting git+https://github.com/pzarabadip/aiida-orca\n  Cloning https://github.com/pzarabadip/aiida-orca to /tmp/pip-req-build-qym6ceq7\n  Running command git clone --filter=blob:none --quiet https://github.com/pzarabadip/aiida-orca /tmp/pip-req-build-qym6ceq7\n  Resolved https://github.com/pzarabadip/aiida-orca to commit 90e9a3b27de0f9767e89ee8903728fabf126b49c\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nINFO: pip is looking at multiple versions of aiida-orca to determine which version is compatible with other requirements. This could take a while.\nERROR: Package 'aiida-orca' requires a different Python: 3.10.13 not in '>=3.11'\n</pre>"
       ],
       "warnings": [
         "<a href='https://github.com/aiidateam/aiida-registry#W002'>W002</a>: AiiDA version not found",
@@ -26158,7 +25127,7 @@
       },
       "commits_count": 0,
       "errors": [
-        "<a href='https://github.com/aiidateam/aiida-registry#E001'>E001</a>: Failed to install plugin aiida-psi4<pre>Collecting git+https://github.com/ltalirz/aiida-psi4\n  Cloning https://github.com/ltalirz/aiida-psi4 to /tmp/pip-req-build-gp10x7ne\n  Running command git clone --filter=blob:none --quiet https://github.com/ltalirz/aiida-psi4 /tmp/pip-req-build-gp10x7ne\n  Resolved https://github.com/ltalirz/aiida-psi4 to commit 637e6b0b29e724a158014269d55d9091c6af48c7\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Installing backend dependencies: started\n  Installing backend dependencies: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nINFO: pip is looking at multiple versions of aiida-psi4 to determine which version is compatible with other requirements. This could take a while.\nERROR: Cannot install aiida-psi4==0.1.0a0 because these package versions have conflicting dependencies.\n\nThe conflict is caused by:\n    aiida-psi4 0.1.0a0 depends on aiida-core<2.0.0 and >=1.6.4\n    The user requested (constraint) aiida-core==2.9.4\n\nAdditionally, some packages in these conflicts have no matching distributions available for your environment:\n    aiida-core\n\nTo fix this you could try to:\n1. loosen the range of package versions you've specified\n2. remove package versions to allow pip to attempt to solve the dependency conflict\n\nERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts\n</pre>"
+        "<a href='https://github.com/aiidateam/aiida-registry#E001'>E001</a>: Failed to install plugin aiida-psi4<pre>Collecting git+https://github.com/ltalirz/aiida-psi4\n  Cloning https://github.com/ltalirz/aiida-psi4 to /tmp/pip-req-build-kxuqq8bx\n  Running command git clone --filter=blob:none --quiet https://github.com/ltalirz/aiida-psi4 /tmp/pip-req-build-kxuqq8bx\n  Resolved https://github.com/ltalirz/aiida-psi4 to commit 637e6b0b29e724a158014269d55d9091c6af48c7\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Installing backend dependencies: started\n  Installing backend dependencies: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nINFO: pip is looking at multiple versions of aiida-psi4 to determine which version is compatible with other requirements. This could take a while.\nERROR: Cannot install aiida-psi4==0.1.0a0 because these package versions have conflicting dependencies.\n\nThe conflict is caused by:\n    aiida-psi4 0.1.0a0 depends on aiida-core<2.0.0 and >=1.6.4\n    The user requested (constraint) aiida-core==2.9.4\n\nAdditionally, some packages in these conflicts have no matching distributions available for your environment:\n    aiida-core\n\nTo fix this you could try to:\n1. loosen the range of package versions you've specified\n2. remove package versions to allow pip to attempt to solve the dependency conflict\n\nERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts\n</pre>"
       ],
       "warnings": [
         "<a href='https://github.com/aiidateam/aiida-registry#W006'>W006</a>: 'development_status' key is deprecated. Use PyPI Trove classifiers in the plugin repository instead."
@@ -26956,7 +25925,7 @@
       },
       "commits_count": 0,
       "errors": [
-        "<a href='https://github.com/aiidateam/aiida-registry#E001'>E001</a>: Failed to install plugin aiida-qeq<pre>Collecting aiida-qeq\n  Downloading aiida-qeq-0.1.0.tar.gz (10 kB)\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Installing backend dependencies: started\n  Installing backend dependencies: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nINFO: pip is looking at multiple versions of aiida-qeq to determine which version is compatible with other requirements. This could take a while.\nERROR: Cannot install aiida-qeq==0.1.0 because these package versions have conflicting dependencies.\n\nThe conflict is caused by:\n    aiida-qeq 0.1.0 depends on aiida-core<1.0.0 and >=0.12.2\n    The user requested (constraint) aiida-core==2.9.4\n\nAdditionally, some packages in these conflicts have no matching distributions available for your environment:\n    aiida-core\n\nTo fix this you could try to:\n1. loosen the range of package versions you've specified\n2. remove package versions to allow pip to attempt to solve the dependency conflict\n\nERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts\n</pre>"
+        "<a href='https://github.com/aiidateam/aiida-registry#E001'>E001</a>: Failed to install plugin aiida-qeq<pre>Collecting aiida-qeq\n  Downloading aiida-qeq-0.1.0.tar.gz (10 kB)\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Installing backend dependencies: started\n  Installing backend dependencies: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nINFO: pip is looking at multiple versions of aiida-qeq to determine which version is compatible with other requirements. This could take a while.\nERROR: Cannot install aiida-qeq==0.1.0 because these package versions have conflicting dependencies.\nERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts\n\nThe conflict is caused by:\n    aiida-qeq 0.1.0 depends on aiida-core<1.0.0 and >=0.12.2\n    The user requested (constraint) aiida-core==2.9.4\n\nAdditionally, some packages in these conflicts have no matching distributions available for your environment:\n    aiida-core\n\nTo fix this you could try to:\n1. loosen the range of package versions you've specified\n2. remove package versions to allow pip to attempt to solve the dependency conflict\n\n</pre>"
       ],
       "warnings": [
         "<a href='https://github.com/aiidateam/aiida-registry#W003'>W003</a>: Missing classifier 'Framework :: AiiDA'",
@@ -32101,7 +31070,7 @@
       "commits_count": 127,
       "development_status": "beta",
       "errors": [
-        "<a href='https://github.com/aiidateam/aiida-registry#E001'>E001</a>: Failed to install plugin aiida-reoptimize<pre>Collecting git+https://github.com/mpds-io/aiida-reoptimize\n  Cloning https://github.com/mpds-io/aiida-reoptimize to /tmp/pip-req-build-yce5f60g\n  Running command git clone --filter=blob:none --quiet https://github.com/mpds-io/aiida-reoptimize /tmp/pip-req-build-yce5f60g\n  Resolved https://github.com/mpds-io/aiida-reoptimize to commit 276040d3b9b6abdf275e4aa103ab9d864e1a5cc8\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nCollecting pymoo<0.7,>=0.6.1.6 (from aiida-reoptimize==0.8.15)\n  Downloading pymoo-0.6.2-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (6.1 kB)\nRequirement already satisfied: aiida-core<3,>=2.5 in ./.local/lib/python3.10/site-packages (from aiida-reoptimize==0.8.15) (2.9.4)\nCollecting mpds_client (from aiida-reoptimize==0.8.15)\n  Downloading mpds_client-0.24.tar.gz (9.7 kB)\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nCollecting ase (from aiida-reoptimize==0.8.15)\n  Downloading ase-3.29.0-py3-none-any.whl.metadata (4.4 kB)\nCollecting spglib>=2.6.0 (from aiida-reoptimize==0.8.15)\n  Downloading spglib-2.7.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (4.2 kB)\nCollecting ase-fleur @ git+https://github.com/JuDFTteam/ase-fleur (from aiida-reoptimize==0.8.15)\n  Cloning https://github.com/JuDFTteam/ase-fleur to /tmp/pip-install-r8022su1/ase-fleur_a2d627546d524ddf8079605de13dbc0d\n  Running command git clone --filter=blob:none --quiet https://github.com/JuDFTteam/ase-fleur /tmp/pip-install-r8022su1/ase-fleur_a2d627546d524ddf8079605de13dbc0d\n  Resolved https://github.com/JuDFTteam/ase-fleur to commit 23418c634832ccf4897bcf8f08811b7f0f3eb136\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nCollecting aiida-fleur>=2.0.0 (from aiida-reoptimize==0.8.15)\n  Downloading aiida_fleur-2.0.0-py3-none-any.whl.metadata (33 kB)\nCollecting aiida-crystal-dft @ git+https://github.com/tilde-lab/aiida-crystal-dft (from aiida-reoptimize==0.8.15)\n  Cloning https://github.com/tilde-lab/aiida-crystal-dft to /tmp/pip-install-r8022su1/aiida-crystal-dft_ed610de487654022a2a1f2347a632658\n  Running command git clone --filter=blob:none --quiet https://github.com/tilde-lab/aiida-crystal-dft /tmp/pip-install-r8022su1/aiida-crystal-dft_ed610de487654022a2a1f2347a632658\n  Resolved https://github.com/tilde-lab/aiida-crystal-dft to commit 693eecbe18aa8a0cb8c5b98b46d384775f5b9834\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nRequirement already satisfied: numpy>=1.17.5 in ./.local/lib/python3.10/site-packages (from aiida-crystal-dft @ git+https://github.com/tilde-lab/aiida-crystal-dft->aiida-reoptimize==0.8.15) (2.2.6)\nCollecting scipy>=1.2.1 (from aiida-crystal-dft @ git+https://github.com/tilde-lab/aiida-crystal-dft->aiida-reoptimize==0.8.15)\n  Downloading scipy-1.15.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (61 kB)\nINFO: pip is looking at multiple versions of aiida-crystal-dft to determine which version is compatible with other requirements. This could take a while.\nERROR: Cannot install aiida-reoptimize and aiida-reoptimize==0.8.15 because these package versions have conflicting dependencies.\n\nThe conflict is caused by:\n    aiida-reoptimize 0.8.15 depends on aiida-core<3 and >=2.5\n    aiida-crystal-dft 0.9.8 depends on aiida-core<2.9.0\n    The user requested (constraint) aiida-core==2.9.4\n\nAdditionally, some packages in these conflicts have no matching distributions available for your environment:\n    aiida-core\n\nTo fix this you could try to:\n1. loosen the range of package versions you've specified\n2. remove package versions to allow pip to attempt to solve the dependency conflict\n\nERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts\n</pre>"
+        "<a href='https://github.com/aiidateam/aiida-registry#E001'>E001</a>: Failed to install plugin aiida-reoptimize<pre>Collecting git+https://github.com/mpds-io/aiida-reoptimize\n  Cloning https://github.com/mpds-io/aiida-reoptimize to /tmp/pip-req-build-wf49wl4h\n  Running command git clone --filter=blob:none --quiet https://github.com/mpds-io/aiida-reoptimize /tmp/pip-req-build-wf49wl4h\n  Resolved https://github.com/mpds-io/aiida-reoptimize to commit 276040d3b9b6abdf275e4aa103ab9d864e1a5cc8\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nCollecting pymoo<0.7,>=0.6.1.6 (from aiida-reoptimize==0.8.15)\n  Downloading pymoo-0.6.2-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (6.1 kB)\nRequirement already satisfied: aiida-core<3,>=2.5 in ./.local/lib/python3.10/site-packages (from aiida-reoptimize==0.8.15) (2.9.4)\nCollecting mpds_client (from aiida-reoptimize==0.8.15)\n  Downloading mpds_client-0.24.tar.gz (9.7 kB)\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nCollecting ase (from aiida-reoptimize==0.8.15)\n  Downloading ase-3.29.0-py3-none-any.whl.metadata (4.4 kB)\nCollecting spglib>=2.6.0 (from aiida-reoptimize==0.8.15)\n  Downloading spglib-2.7.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (4.2 kB)\nCollecting ase-fleur @ git+https://github.com/JuDFTteam/ase-fleur (from aiida-reoptimize==0.8.15)\n  Cloning https://github.com/JuDFTteam/ase-fleur to /tmp/pip-install-qnlbbxbg/ase-fleur_98755804973a44899e7d3c5a8274d445\n  Running command git clone --filter=blob:none --quiet https://github.com/JuDFTteam/ase-fleur /tmp/pip-install-qnlbbxbg/ase-fleur_98755804973a44899e7d3c5a8274d445\n  Resolved https://github.com/JuDFTteam/ase-fleur to commit 23418c634832ccf4897bcf8f08811b7f0f3eb136\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nCollecting aiida-fleur>=2.0.0 (from aiida-reoptimize==0.8.15)\n  Downloading aiida_fleur-2.0.0-py3-none-any.whl.metadata (33 kB)\nCollecting aiida-crystal-dft @ git+https://github.com/tilde-lab/aiida-crystal-dft (from aiida-reoptimize==0.8.15)\n  Cloning https://github.com/tilde-lab/aiida-crystal-dft to /tmp/pip-install-qnlbbxbg/aiida-crystal-dft_56a23b98d6ad4e2391c0da43568e2b4b\n  Running command git clone --filter=blob:none --quiet https://github.com/tilde-lab/aiida-crystal-dft /tmp/pip-install-qnlbbxbg/aiida-crystal-dft_56a23b98d6ad4e2391c0da43568e2b4b\n  Resolved https://github.com/tilde-lab/aiida-crystal-dft to commit 693eecbe18aa8a0cb8c5b98b46d384775f5b9834\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nRequirement already satisfied: numpy>=1.17.5 in ./.local/lib/python3.10/site-packages (from aiida-crystal-dft @ git+https://github.com/tilde-lab/aiida-crystal-dft->aiida-reoptimize==0.8.15) (2.2.6)\nCollecting scipy>=1.2.1 (from aiida-crystal-dft @ git+https://github.com/tilde-lab/aiida-crystal-dft->aiida-reoptimize==0.8.15)\n  Downloading scipy-1.15.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (61 kB)\nINFO: pip is looking at multiple versions of aiida-crystal-dft to determine which version is compatible with other requirements. This could take a while.\nERROR: Cannot install aiida-reoptimize and aiida-reoptimize==0.8.15 because these package versions have conflicting dependencies.\n\nThe conflict is caused by:\n    aiida-reoptimize 0.8.15 depends on aiida-core<3 and >=2.5\n    aiida-crystal-dft 0.9.8 depends on aiida-core<2.9.0\n    The user requested (constraint) aiida-core==2.9.4\n\nAdditionally, some packages in these conflicts have no matching distributions available for your environment:\n    aiida-core\n\nTo fix this you could try to:\n1. loosen the range of package versions you've specified\n2. remove package versions to allow pip to attempt to solve the dependency conflict\n\nERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts\n</pre>"
       ],
       "warnings": [],
       "summaryinfo": [
@@ -35684,7 +34653,7 @@
       },
       "commits_count": 0,
       "errors": [
-        "<a href='https://github.com/aiidateam/aiida-registry#E001'>E001</a>: Failed to install plugin aiida-supercell<pre>Collecting git+https://github.com/pzarabadip/aiida-supercell\n  Cloning https://github.com/pzarabadip/aiida-supercell to /tmp/pip-req-build-bibrvwnv\n  Running command git clone --filter=blob:none --quiet https://github.com/pzarabadip/aiida-supercell /tmp/pip-req-build-bibrvwnv\n  Resolved https://github.com/pzarabadip/aiida-supercell to commit 24a89f990fcf84584a51f49b53311a5c6db18347\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Installing backend dependencies: started\n  Installing backend dependencies: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nINFO: pip is looking at multiple versions of aiida-supercell to determine which version is compatible with other requirements. This could take a while.\nERROR: Cannot install aiida-supercell==1.0.1 because these package versions have conflicting dependencies.\n\nThe conflict is caused by:\n    aiida-supercell 1.0.1 depends on aiida-core<2.0 and >=1.0.0\n    The user requested (constraint) aiida-core==2.9.4\n\nAdditionally, some packages in these conflicts have no matching distributions available for your environment:\n    aiida-core\n\nTo fix this you could try to:\n1. loosen the range of package versions you've specified\n2. remove package versions to allow pip to attempt to solve the dependency conflict\n\nERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts\n</pre>"
+        "<a href='https://github.com/aiidateam/aiida-registry#E001'>E001</a>: Failed to install plugin aiida-supercell<pre>Collecting git+https://github.com/pzarabadip/aiida-supercell\n  Cloning https://github.com/pzarabadip/aiida-supercell to /tmp/pip-req-build-6uw7v7ux\n  Running command git clone --filter=blob:none --quiet https://github.com/pzarabadip/aiida-supercell /tmp/pip-req-build-6uw7v7ux\n  Resolved https://github.com/pzarabadip/aiida-supercell to commit 24a89f990fcf84584a51f49b53311a5c6db18347\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Installing backend dependencies: started\n  Installing backend dependencies: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nINFO: pip is looking at multiple versions of aiida-supercell to determine which version is compatible with other requirements. This could take a while.\nERROR: Cannot install aiida-supercell==1.0.1 because these package versions have conflicting dependencies.\n\nThe conflict is caused by:\n    aiida-supercell 1.0.1 depends on aiida-core<2.0 and >=1.0.0\n    The user requested (constraint) aiida-core==2.9.4\n\nAdditionally, some packages in these conflicts have no matching distributions available for your environment:\n    aiida-core\n\nTo fix this you could try to:\n1. loosen the range of package versions you've specified\n2. remove package versions to allow pip to attempt to solve the dependency conflict\n\nERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts\n</pre>"
       ],
       "warnings": [
         "<a href='https://github.com/aiidateam/aiida-registry#W003'>W003</a>: Missing classifier 'Framework :: AiiDA'",
@@ -37956,7 +36925,7 @@
       "commits_count": 0,
       "development_status": "stable",
       "errors": [
-        "<a href='https://github.com/aiidateam/aiida-registry#E001'>E001</a>: Failed to install plugin aiida-z2pack<pre>Collecting git+https://github.com/AntimoMarrazzo/aiida-z2pack\n  Cloning https://github.com/AntimoMarrazzo/aiida-z2pack to /tmp/pip-req-build-ap8mjp0r\n  Running command git clone --filter=blob:none --quiet https://github.com/AntimoMarrazzo/aiida-z2pack /tmp/pip-req-build-ap8mjp0r\n  Resolved https://github.com/AntimoMarrazzo/aiida-z2pack to commit 01a06de726c8b3eab7d18d1a36b4631ad8216f8b\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nRequirement already satisfied: numpy in ./.local/lib/python3.10/site-packages (from aiida-z2pack==3.0.1) (2.2.6)\nCollecting z2pack==2.1.1 (from aiida-z2pack==3.0.1)\n  Downloading z2pack-2.1.1-py3-none-any.whl.metadata (2.3 kB)\nINFO: pip is looking at multiple versions of aiida-z2pack to determine which version is compatible with other requirements. This could take a while.\nERROR: Cannot install aiida-z2pack==3.0.1 because these package versions have conflicting dependencies.\n\nThe conflict is caused by:\n    aiida-z2pack 3.0.1 depends on aiida-core<=2.2.2 and >=2.1.2\n    The user requested (constraint) aiida-core==2.9.4\n\nAdditionally, some packages in these conflicts have no matching distributions available for your environment:\n    aiida-core\n\nTo fix this you could try to:\n1. loosen the range of package versions you've specified\n2. remove package versions to allow pip to attempt to solve the dependency conflict\n\nERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts\n</pre>"
+        "<a href='https://github.com/aiidateam/aiida-registry#E001'>E001</a>: Failed to install plugin aiida-z2pack<pre>Collecting git+https://github.com/AntimoMarrazzo/aiida-z2pack\n  Cloning https://github.com/AntimoMarrazzo/aiida-z2pack to /tmp/pip-req-build-s13swx5k\n  Running command git clone --filter=blob:none --quiet https://github.com/AntimoMarrazzo/aiida-z2pack /tmp/pip-req-build-s13swx5k\n  Resolved https://github.com/AntimoMarrazzo/aiida-z2pack to commit 01a06de726c8b3eab7d18d1a36b4631ad8216f8b\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nRequirement already satisfied: numpy in ./.local/lib/python3.10/site-packages (from aiida-z2pack==3.0.1) (2.2.6)\nCollecting z2pack==2.1.1 (from aiida-z2pack==3.0.1)\n  Downloading z2pack-2.1.1-py3-none-any.whl.metadata (2.3 kB)\nINFO: pip is looking at multiple versions of aiida-z2pack to determine which version is compatible with other requirements. This could take a while.\nERROR: Cannot install aiida-z2pack==3.0.1 because these package versions have conflicting dependencies.\n\nThe conflict is caused by:\n    aiida-z2pack 3.0.1 depends on aiida-core<=2.2.2 and >=2.1.2\n    The user requested (constraint) aiida-core==2.9.4\n\nAdditionally, some packages in these conflicts have no matching distributions available for your environment:\n    aiida-core\n\nTo fix this you could try to:\n1. loosen the range of package versions you've specified\n2. remove package versions to allow pip to attempt to solve the dependency conflict\n\nERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts\n</pre>"
       ],
       "warnings": [],
       "summaryinfo": [
